@@ -1,0 +1,302 @@
+{
+  "benchmark": "proofsearch-studio-offline-stress-v1",
+  "deterministic_inputs": true,
+  "network_used": false,
+  "case_count": 240,
+  "integrity": {
+    "evidence": 510,
+    "exact_citations": 510,
+    "tamper_rejections": 510,
+    "valid_bundles": 240,
+    "invalid_bundle_rejections": 240
+  },
+  "retrieval": {
+    "cases": 240,
+    "evidence_records": 510,
+    "documents_represented": 360,
+    "positive_cases_with_evidence": 60,
+    "unicode_offset_checks": 510,
+    "limit_checks": 240,
+    "local_provider_calls": 0
+  },
+  "outcome": {
+    "cases": 240,
+    "expected_calculation_cases": 60,
+    "calculations_returned": 40,
+    "expected_suppression_cases": 210,
+    "suppressed_calculations": 190,
+    "outcome_matches": 220,
+    "outcome_mismatches": [
+      {
+        "case": 8,
+        "kind": "positive",
+        "limits": [
+          5,
+          5,
+          3000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 3
+      },
+      {
+        "case": 20,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          300
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 32,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          1800
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 44,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          12000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 56,
+        "kind": "positive",
+        "limits": [
+          5,
+          5,
+          3000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 3
+      },
+      {
+        "case": 68,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          300
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 80,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          1800
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 92,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          12000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 104,
+        "kind": "positive",
+        "limits": [
+          5,
+          5,
+          3000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 3
+      },
+      {
+        "case": 116,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          300
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 128,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          1800
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 140,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          12000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 152,
+        "kind": "positive",
+        "limits": [
+          5,
+          5,
+          3000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 3
+      },
+      {
+        "case": 164,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          300
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 176,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          1800
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 188,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          12000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 200,
+        "kind": "positive",
+        "limits": [
+          5,
+          5,
+          3000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 3
+      },
+      {
+        "case": 212,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          300
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 224,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          1800
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      },
+      {
+        "case": 236,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          12000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "evidence_count": 2
+      }
+    ]
+  },
+  "strata": {
+    "positive": {
+      "cases": 60,
+      "evidence_records": 135,
+      "calculations": 40
+    },
+    "missing": {
+      "cases": 60,
+      "evidence_records": 120,
+      "calculations": 0
+    },
+    "ambiguous": {
+      "cases": 60,
+      "evidence_records": 120,
+      "calculations": 0
+    },
+    "hostile": {
+      "cases": 60,
+      "evidence_records": 135,
+      "calculations": 0
+    }
+  },
+  "validation": {
+    "checks": 11,
+    "expected_accepts": 2,
+    "expected_rejects": 9,
+    "matches": 11,
+    "mismatches": []
+  },
+  "elapsed_seconds": 0.362
+}

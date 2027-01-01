@@ -1,0 +1,195 @@
+{
+  "scope": "Same-team synthetic policy review, fixture retrieval only. No API requests.",
+  "input_sha256": "9f79681138d9494ad6e1ce9112cfdae3cc0fdea92be48ccd7896809fe811f59f",
+  "source_sha256": {
+    "engine.py": "c996cf4d69bb784b7d658b36caeb6125f276fa242ba00c48456b75c7781ca9c6",
+    "research.py": "184125ed7e30ce003f54239c8e0a7a8a7e8eaf19c016b165b2ba3139ef732840",
+    "policy_eval.py": "e43e203ff649e8c23ca404780b8fd5ce01bf3d91f6741d857e6602c8af864175",
+    "server.py": "a69c0c4a3a17c79defcde16b20d5589ec39a377a77a37fd5d45ac829a62abc89"
+  },
+  "cases": 16,
+  "states_matched": 16,
+  "calculations_matched": 16,
+  "quotes_required": 45,
+  "quotes_missed": 0,
+  "findings": 64,
+  "exact": 64,
+  "rows": [
+    {
+      "id": "challenge-01",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": "$216.00",
+      "minimum": "$216.00",
+      "missed": [],
+      "required": 2,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "challenge-02",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 4,
+      "findings": 4
+    },
+    {
+      "id": "challenge-03",
+      "expected": "conflict",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "challenge-04",
+      "expected": "conflict",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 6,
+      "findings": 6
+    },
+    {
+      "id": "challenge-05",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 4,
+      "findings": 4
+    },
+    {
+      "id": "challenge-06",
+      "expected": "insufficient",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 1,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "challenge-07",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 6,
+      "findings": 6
+    },
+    {
+      "id": "challenge-08",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 4,
+      "findings": 4
+    },
+    {
+      "id": "challenge-09",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "challenge-10",
+      "expected": "conflict",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 4,
+      "findings": 4
+    },
+    {
+      "id": "challenge-11",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 5,
+      "findings": 5
+    },
+    {
+      "id": "challenge-12",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 4,
+      "findings": 4
+    },
+    {
+      "id": "challenge-13",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "challenge-14",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 5,
+      "findings": 5
+    },
+    {
+      "id": "challenge-15",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "challenge-16",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 4,
+      "findings": 4
+    }
+  ]
+}

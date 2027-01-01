@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "totals": {
+    "cases": 1600,
+    "positives": 100,
+    "correct_estimates": 100,
+    "exclusions": 1500,
+    "withheld": 1500,
+    "exact": 1600,
+    "evidence": 1600,
+    "bounded": 1600,
+    "calls": 0
+  },
+  "failed_indices": [],
+  "scope": "5 prices x 5 terms x 4 phrasings x 16 conditions. Template regression coverage only."
+}

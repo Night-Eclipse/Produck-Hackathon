@@ -1,0 +1,23 @@
+3/3 passages match their snapshots and IDs. Origin and claim support remain unverified.
+[
+  [
+    {
+      "record": 1,
+      "evidence_id": "ev_e0ebf9021e23543367a572cc60ba6e23",
+      "start": 126,
+      "end": 143
+    },
+    {
+      "record": 2,
+      "evidence_id": "ev_1de4af3de47aa3740953be9577787370",
+      "start": 351,
+      "end": 368
+    },
+    {
+      "record": 3,
+      "evidence_id": "ev_e48d97ed8a94d38b09337c513522b376",
+      "start": 346,
+      "end": 363
+    }
+  ]
+]

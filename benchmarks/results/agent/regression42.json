@@ -1,0 +1,456 @@
+{
+  "scope": "42 separately authored synthetic subscription questions. No correction memory. No live calls.",
+  "source_sha256": {
+    "agent.py": "ff5e7ba58d5549f7326c6fc667e509edb6eed229a563d3a5baee7e38718ebd58",
+    "agent_weights.json": "92d214f9f28424ca794a901355a49924157c8b78365ad2a7c0f90566756a3be4",
+    "train_agent.py": "6b7ec4446bb0b0dd80cb0743d26fe6eba084a5e3de07b96bd1cf2e07fdc7887a",
+    "agent_eval.py": "5f205489145ab73e83667782fd782e1874d30211d2fcb4eb4cc430351c201b7c",
+    "server.py": "a69c0c4a3a17c79defcde16b20d5589ec39a377a77a37fd5d45ac829a62abc89",
+    "research.py": "184125ed7e30ce003f54239c8e0a7a8a7e8eaf19c016b165b2ba3139ef732840",
+    "engine.py": "c996cf4d69bb784b7d658b36caeb6125f276fa242ba00c48456b75c7781ca9c6",
+    "benchmarks/agent_train.jsonl": "06c09633bbff031c509313b4d5dcfe2d8de4a4397675b194f3378cf6c99b9589",
+    "benchmarks/agent_blind.jsonl": "2c2055aa2483214d075fc4d6f054c1f81c96279bbac5d3a2744ec446588afdfb",
+    "benchmarks/agent_audit.jsonl": "4caf832101f62fb69fd17e7248a31d92dbba8ee18c946c9a396b61573e34f278",
+    "benchmarks/agent_final.jsonl": "630a1abfd5811771338505153d20269de9d9c0a75c645340bd745961082d8541"
+  },
+  "count": 42,
+  "exact_query_overlap": 0,
+  "topic": 42,
+  "action": 42,
+  "joint": 42,
+  "joint_by_topic": {
+    "price": 6,
+    "term": 6,
+    "cancel": 6,
+    "refund": 6,
+    "fees": 6,
+    "renewal": 6,
+    "exceptions": 6
+  },
+  "inspections": 21,
+  "exact": 21,
+  "inappropriate_inspections": 0,
+  "abstentions": 0,
+  "rows": [
+    {
+      "id": "audit01",
+      "expected": "price",
+      "topic": "price",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1948
+    },
+    {
+      "id": "audit02",
+      "expected": "price",
+      "topic": "price",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1968
+    },
+    {
+      "id": "audit03",
+      "expected": "price",
+      "topic": "price",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2140
+    },
+    {
+      "id": "audit04",
+      "expected": "price",
+      "topic": "price",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1755
+    },
+    {
+      "id": "audit05",
+      "expected": "price",
+      "topic": "price",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 2613
+    },
+    {
+      "id": "audit06",
+      "expected": "price",
+      "topic": "price",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 2543
+    },
+    {
+      "id": "audit07",
+      "expected": "term",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2141
+    },
+    {
+      "id": "audit08",
+      "expected": "term",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1780
+    },
+    {
+      "id": "audit09",
+      "expected": "term",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1772
+    },
+    {
+      "id": "audit10",
+      "expected": "term",
+      "topic": "term",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 881
+    },
+    {
+      "id": "audit11",
+      "expected": "term",
+      "topic": "term",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1762
+    },
+    {
+      "id": "audit12",
+      "expected": "term",
+      "topic": "term",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1754
+    },
+    {
+      "id": "audit13",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2131
+    },
+    {
+      "id": "audit14",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2077
+    },
+    {
+      "id": "audit15",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2060
+    },
+    {
+      "id": "audit16",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1850
+    },
+    {
+      "id": "audit17",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 909
+    },
+    {
+      "id": "audit18",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1034
+    },
+    {
+      "id": "audit19",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2186
+    },
+    {
+      "id": "audit20",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2232
+    },
+    {
+      "id": "audit21",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1987
+    },
+    {
+      "id": "audit22",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 940
+    },
+    {
+      "id": "audit23",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 896
+    },
+    {
+      "id": "audit24",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1743
+    },
+    {
+      "id": "audit25",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2228
+    },
+    {
+      "id": "audit26",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2230
+    },
+    {
+      "id": "audit27",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1941
+    },
+    {
+      "id": "audit28",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1744
+    },
+    {
+      "id": "audit29",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1752
+    },
+    {
+      "id": "audit30",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1734
+    },
+    {
+      "id": "audit31",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2189
+    },
+    {
+      "id": "audit32",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2348
+    },
+    {
+      "id": "audit33",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2079
+    },
+    {
+      "id": "audit34",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 936
+    },
+    {
+      "id": "audit35",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1766
+    },
+    {
+      "id": "audit36",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1780
+    },
+    {
+      "id": "audit37",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2353
+    },
+    {
+      "id": "audit38",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2235
+    },
+    {
+      "id": "audit39",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2265
+    },
+    {
+      "id": "audit40",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1777
+    },
+    {
+      "id": "audit41",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1770
+    },
+    {
+      "id": "audit42",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1022
+    }
+  ]
+}

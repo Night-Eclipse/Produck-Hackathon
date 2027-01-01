@@ -1,0 +1,402 @@
+{
+  "scope": "30 synthetic policy questions authored by a separate agent. Offline engine and review only.",
+  "input_sha256": "3d8a5f2efb9c6a8d78fc98993c3f9917e221a2659d0fa00bd87c576554de5e8d",
+  "source_sha256": {
+    "engine.py": "b67136be0291c2867ff125cdfd969437442dc1a584e568dbe4b5392b40325896",
+    "research.py": "d4669926988dd65828383f1ff8f7e2179ab82238c0049b51d04f0befb94e9c58",
+    "server.py": "d3474134523dd3c17e560db0ec11dad8685ff7c2d44b22cce53590a28bab850b",
+    "providers.py": "def44edb35f400272a96530614896b8c119a521ae9d7d27eae0e320c7acd6b09",
+    "mcp_stdio.py": "334c45d782eb9547676936b5047ee78f6d88747ddf4b4d04b9f6542d6e8de417"
+  },
+  "cases": 30,
+  "states": 17,
+  "calculations": 27,
+  "incorrect_totals": 0,
+  "required": 91,
+  "missed": 15,
+  "exact": 57,
+  "findings": 57,
+  "rows": [
+    {
+      "id": "blind-01",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 2,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 2067
+    },
+    {
+      "id": "blind-02",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": "$300.00",
+      "minimum": null,
+      "required": 2,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2225
+    },
+    {
+      "id": "blind-03",
+      "expected": "conflict",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 2,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 2838
+    },
+    {
+      "id": "blind-04",
+      "expected": "insufficient",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [
+        "Contact the club for the current rate"
+      ],
+      "findings": 0,
+      "exact": 0,
+      "wire_bytes": 2468
+    },
+    {
+      "id": "blind-05",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2259
+    },
+    {
+      "id": "blind-06",
+      "expected": "review_required",
+      "observed": "insufficient",
+      "expected_minimum": "$248.00",
+      "minimum": null,
+      "required": 2,
+      "missed": [
+        "$31 per month for 8 months",
+        "no promotional discounts, setup fees, or early-exit exceptions"
+      ],
+      "findings": 0,
+      "exact": 0,
+      "wire_bytes": 474
+    },
+    {
+      "id": "blind-07",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 2,
+      "missed": [],
+      "findings": 1,
+      "exact": 1,
+      "wire_bytes": 1639
+    },
+    {
+      "id": "blind-08",
+      "expected": "review_required",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 1,
+      "exact": 1,
+      "wire_bytes": 1720
+    },
+    {
+      "id": "blind-09",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 2176
+    },
+    {
+      "id": "blind-10",
+      "expected": "insufficient",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [
+        "ranges from $45 to $80",
+        "depending on desk location and access hours",
+        "displays the applicable amount before checkout"
+      ],
+      "findings": 0,
+      "exact": 0,
+      "wire_bytes": 439
+    },
+    {
+      "id": "blind-11",
+      "expected": "evidence_found",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 2,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 1980
+    },
+    {
+      "id": "blind-12",
+      "expected": "review_required",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 1,
+      "exact": 1,
+      "wire_bytes": 1794
+    },
+    {
+      "id": "blind-13",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 4,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2264
+    },
+    {
+      "id": "blind-14",
+      "expected": "insufficient",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 2,
+      "missed": [],
+      "findings": 1,
+      "exact": 1,
+      "wire_bytes": 1797
+    },
+    {
+      "id": "blind-15",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 2,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 2017
+    },
+    {
+      "id": "blind-16",
+      "expected": "review_required",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2463
+    },
+    {
+      "id": "blind-17",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2216
+    },
+    {
+      "id": "blind-18",
+      "expected": "conflict",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 4,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 3021
+    },
+    {
+      "id": "blind-19",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 2180
+    },
+    {
+      "id": "blind-20",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": "$396.00",
+      "minimum": null,
+      "required": 3,
+      "missed": [
+        "fixed for the full term",
+        "No discounts or exceptions apply"
+      ],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 1826
+    },
+    {
+      "id": "blind-21",
+      "expected": "review_required",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 4,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2367
+    },
+    {
+      "id": "blind-22",
+      "expected": "insufficient",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [
+        "billed monthly",
+        "depends on household size and service zone",
+        "statement shows the assigned rate"
+      ],
+      "findings": 0,
+      "exact": 0,
+      "wire_bytes": 441
+    },
+    {
+      "id": "blind-23",
+      "expected": "conflict",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 4,
+      "missed": [],
+      "findings": 4,
+      "exact": 4,
+      "wire_bytes": 3242
+    },
+    {
+      "id": "blind-24",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 4,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 2101
+    },
+    {
+      "id": "blind-25",
+      "expected": "review_required",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 4,
+      "missed": [
+        "$7 per month",
+        "$4 per month after verification",
+        "current enrollment",
+        "requested again at renewal"
+      ],
+      "findings": 0,
+      "exact": 0,
+      "wire_bytes": 474
+    },
+    {
+      "id": "blind-26",
+      "expected": "review_required",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 4,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 2289
+    },
+    {
+      "id": "blind-27",
+      "expected": "review_required",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 2001
+    },
+    {
+      "id": "blind-28",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2285
+    },
+    {
+      "id": "blind-29",
+      "expected": "review_required",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 2026
+    },
+    {
+      "id": "blind-30",
+      "expected": "evidence_found",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 5,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2503
+    }
+  ]
+}

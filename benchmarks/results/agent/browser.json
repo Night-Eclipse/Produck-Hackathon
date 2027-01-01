@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "model focus and fixed calculation",
+    "one correction, no search or recalculation",
+    "explicit export has only question and topic",
+    "inspect suggestion and verify exact quote",
+    "repeat uses session feedback",
+    "independent browser context stays unchanged",
+    "390px correction layout",
+    "reset restores model",
+    "missing evidence leads to a question",
+    "conflicting evidence prompts comparison"
+  ],
+  "passed": true,
+  "offline": true
+}

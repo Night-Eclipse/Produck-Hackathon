@@ -1,0 +1,153 @@
+{
+  "scope": "Same-team synthetic policy review, fixture retrieval only. No API requests.",
+  "input_sha256": "3266f96739f7c3b4f16a1ec04d1f206e9ad7a2c08b940c72c3e310a86a189c49",
+  "source_sha256": {
+    "engine.py": "13faf1fef5ff5956a350ec2965e38b4fa888e8832c048e3741787b390c49a609",
+    "research.py": "31af8e6aba0d61896dc5e9dc8515da4d8b19fde45a584cc85cf26ade6f11a655",
+    "policy_eval.py": "e43e203ff649e8c23ca404780b8fd5ce01bf3d91f6741d857e6602c8af864175",
+    "server.py": "8ee984413edbabe07ac62f4a1a5a5181b36e1218b4702a0fcb25c36900c7be6f"
+  },
+  "cases": 12,
+  "states_matched": 9,
+  "calculations_matched": 11,
+  "quotes_required": 26,
+  "quotes_missed": 1,
+  "findings": 25,
+  "exact": 25,
+  "rows": [
+    {
+      "id": "independent-01",
+      "expected": "evidence_found",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 2,
+      "findings": 2
+    },
+    {
+      "id": "independent-02",
+      "expected": "evidence_found",
+      "observed": "review_required",
+      "expected_minimum": "$72.00",
+      "minimum": "$72.00",
+      "missed": [],
+      "required": 1,
+      "exact": 2,
+      "findings": 2
+    },
+    {
+      "id": "independent-03",
+      "expected": "conflict",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "independent-04",
+      "expected": "insufficient",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 0,
+      "findings": 0
+    },
+    {
+      "id": "independent-05",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 2,
+      "findings": 2
+    },
+    {
+      "id": "independent-06",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 2,
+      "findings": 2
+    },
+    {
+      "id": "independent-07",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 1,
+      "findings": 1
+    },
+    {
+      "id": "independent-08",
+      "expected": "evidence_found",
+      "observed": "review_required",
+      "expected_minimum": "$60.00",
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "independent-09",
+      "expected": "insufficient",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [
+        "fees are calculated based on the services selected"
+      ],
+      "required": 2,
+      "exact": 2,
+      "findings": 2
+    },
+    {
+      "id": "independent-10",
+      "expected": "conflict",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "independent-11",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "independent-12",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 2,
+      "findings": 2
+    }
+  ]
+}

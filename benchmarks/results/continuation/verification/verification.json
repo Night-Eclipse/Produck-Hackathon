@@ -1,0 +1,170 @@
+{
+  "recorded_at": "2027-01-01T12:31:37.989979+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "name": "agent",
+      "passed": true,
+      "seconds": 0.222
+    },
+    {
+      "name": "coaching",
+      "passed": true,
+      "seconds": 0.291
+    },
+    {
+      "name": "unit",
+      "passed": true,
+      "seconds": 20.124
+    },
+    {
+      "name": "bundle",
+      "passed": true,
+      "seconds": 0.055
+    },
+    {
+      "name": "policy",
+      "passed": true,
+      "seconds": 0.127
+    },
+    {
+      "name": "challenge",
+      "passed": true,
+      "seconds": 0.132
+    },
+    {
+      "name": "blind_repeat",
+      "passed": true,
+      "seconds": 0.119
+    },
+    {
+      "name": "commitment",
+      "passed": true,
+      "seconds": 0.058
+    },
+    {
+      "name": "http",
+      "passed": true,
+      "seconds": 0.178
+    },
+    {
+      "name": "https",
+      "passed": true,
+      "seconds": 1.035
+    },
+    {
+      "name": "benchmark",
+      "passed": true,
+      "seconds": 0.134
+    },
+    {
+      "name": "audit",
+      "passed": true,
+      "seconds": 0.715
+    },
+    {
+      "name": "javascript",
+      "passed": true,
+      "seconds": 0.028
+    },
+    {
+      "name": "benchmark_acceptance",
+      "passed": true
+    }
+  ],
+  "live_provider_calls": 0,
+  "browser": "Run browser_smoke.py separately if Playwright and Chromium are installed.",
+  "source_sha256": {
+    "agent.py": "ff5e7ba58d5549f7326c6fc667e509edb6eed229a563d3a5baee7e38718ebd58",
+    "agent_browser.py": "d7c73e141b67a27034b626c0440654a8d1c877bc525284d9e83dfc6465fd1147",
+    "agent_eval.py": "5f205489145ab73e83667782fd782e1874d30211d2fcb4eb4cc430351c201b7c",
+    "agent_weights.json": "92d214f9f28424ca794a901355a49924157c8b78365ad2a7c0f90566756a3be4",
+    "benchmarks/__init__.py": "d140eaa056459f7433a936ccad710674d306875db7adb3f9a977cd1eec52c864",
+    "benchmarks/agent_audit.jsonl": "4caf832101f62fb69fd17e7248a31d92dbba8ee18c946c9a396b61573e34f278",
+    "benchmarks/agent_blind.jsonl": "2c2055aa2483214d075fc4d6f054c1f81c96279bbac5d3a2744ec446588afdfb",
+    "benchmarks/agent_final.jsonl": "630a1abfd5811771338505153d20269de9d9c0a75c645340bd745961082d8541",
+    "benchmarks/agent_train.jsonl": "06c09633bbff031c509313b4d5dcfe2d8de4a4397675b194f3378cf6c99b9589",
+    "benchmarks/cases.jsonl": "482c9fb3fdef4454592ba4a936029102035af2c4827d63b998ade25227d7b656",
+    "benchmarks/challenge.jsonl": "9f79681138d9494ad6e1ce9112cfdae3cc0fdea92be48ccd7896809fe811f59f",
+    "benchmarks/final-blind.jsonl": "db2cdcabd9a53115b5636524b5032df7289367fca87fa2623876677484808b5f",
+    "benchmarks/fresh.jsonl": "3266f96739f7c3b4f16a1ec04d1f206e9ad7a2c08b940c72c3e310a86a189c49",
+    "benchmarks/holdout.jsonl": "4adba74986bed93ec2b1d44ea1b0673e77de96797ff8b9e816ec7d0976ff385e",
+    "benchmarks/label-review.json": "739572f666f2dc74c5fc8d088380c3fd740f0e712fcfc3d38a61d198d7f38458",
+    "benchmarks/longform.jsonl": "7b7212257fef27f3f128baa446887f66d01cb13c21cb027f20980e53be0938f3",
+    "benchmarks/policy-review.jsonl": "503a947733cb239bf806bd785c4915bec46f2e0fa724978b1ae1769b6ce39bc7",
+    "benchmarks/reviewed-v2.jsonl": "c5674d9edc312e609eae7a19a1442a2ec9c5241df8abb34e0989e9894da824a7",
+    "benchmarks/run.py": "b014ba96465a2fd3716d3afd1857a11c83e265c72b30797b668cb148834c4794",
+    "benchmarks/sealed.jsonl": "4363ccf0342abb0f2422f3960327ba3ec9d69323221ea8c435ef5641d2eebebf",
+    "benchmarks/showcase.jsonl": "a7f7d52a4aa1062eb221ac216ebae5e76fcca6dadb6ff8588e85b469be0a5814",
+    "benchmarks/studio.jsonl": "3d8a5f2efb9c6a8d78fc98993c3f9917e221a2659d0fa00bd87c576554de5e8d",
+    "benchmarks/studio_fresh.jsonl": "7ff94032f1b65272bf966f33f1410acc3a76ea0cf9376b56e3117bd999c19a0a",
+    "benchmarks/unseen.jsonl": "1ad9b3f33c33f97cf3d5b76ee85e10c63d63f2eb8c8365721fce40477c335ab4",
+    "browser_smoke.py": "e8a0ec1f2d6be7115c42dd1171e6a43f4047644fe0cb71fa4db2db300ebb82df",
+    "check_bundle.py": "e8fcba40f5e0066c2181963f6c229c741e9f96612ce67adfcf02db4d08fe8ce5",
+    "coach_eval.py": "32893432b41f5365dfe05eb2e94d05db5270f79ca90ca96fcacef928c4c64fbf",
+    "connections.py": "a9eca18a0f83b81ef9a12734ad2edd73cbd2e03b48f33b3f867929fa54631bf9",
+    "docker_server.py": "8c10048c6256cc554b0b4b7d68b888f1e1af31a31120afed4db480a2d51ec6cd",
+    "engine.py": "c996cf4d69bb784b7d658b36caeb6125f276fa242ba00c48456b75c7781ca9c6",
+    "fixtures.py": "98fad3b41e653a5a96c2bbf4333673f3a7935a4b27db811515b83e7f984a2aed",
+    "gateway.py": "bac24de3e65f29840d7a23e0544c17e1eedee56a147b93910532d6ee3a903647",
+    "https_smoke.py": "8e1122c2ce4261f33a90bcd167d44114a502ebf6840387282e6f779d5fea177f",
+    "integration_smoke.py": "5cc534e3b3707c7224e2e45325b64fc0e1fa0e99026aeb2a3d4f55e5c349454b",
+    "judge.py": "893fd03d4eee277926e56a54bd9980d03838995c3c3ad12c37acc457ec2258eb",
+    "judge_browser.py": "8036bbf77ee4fd8bf81837d828ffd4359fd322a2c6db68f2fa8b08c37ba0d3d5",
+    "mcp_stdio.py": "fb069922291885ed01a26073d3fd13ad0b68f6f70bb60404691ee7f64de79a01",
+    "package_release.py": "dcbfa680c861f6ccc00a6fb43fe6d32db1b1ad7397f54d720e7dd33b5bc26fcd",
+    "policy_eval.py": "e43e203ff649e8c23ca404780b8fd5ce01bf3d91f6741d857e6602c8af864175",
+    "provider_budget.py": "28fb0ea1419395719a441a42c464a761b2872830aa64232a0cb30773c58de6e9",
+    "providers.py": "def44edb35f400272a96530614896b8c119a521ae9d7d27eae0e320c7acd6b09",
+    "qualify_live.py": "cbd10d2c18fba8474a94a9dfe1c85fa67fe1fa5b7058d89f9c92e983e86f06f7",
+    "qualify_research.py": "9f0e04e6ab5237ddbda4bb990a7fde0a3a6d65eff585af3840fe0cb2716d891b",
+    "record_demo.py": "bdec63512e421f708b3fb22d601b88a2173ffdee90599b8fbc8be62849034766",
+    "release_audit.py": "5e5163fb5b2ec3281da299ed4ef8fba1f2ad15836e7bbb92c0d3e027081845f6",
+    "research.py": "184125ed7e30ce003f54239c8e0a7a8a7e8eaf19c016b165b2ba3139ef732840",
+    "review/battery.json": "8932a7f302601f9dc354530830664af46e41ca872b69582d096ee288ee39b638",
+    "review/commitment.json": "92b7ff41dd8b6d4c44f12d1c1c137a3b33daff5187c288903082eed362602a72",
+    "review_citation.py": "d7e6c2b65a3a291b6275c472951562fc335d64212924802bd5c9e2435fc4a74f",
+    "server.py": "a69c0c4a3a17c79defcde16b20d5589ec39a377a77a37fd5d45ac829a62abc89",
+    "showcase_eval.py": "d55a64bc54203f92f3c346560f9f380e5b3f640718407d3e710feae77c7b02c3",
+    "start_live.py": "e6c456a5673fb8827ea649aab4358fccdf9eb13674711db8d36aeb9435304142",
+    "static/app.js": "424ea66931b006186b2d5e74ef2973c8da811dd6203a773526357d89a3c2f538",
+    "static/favicon.svg": "ab94dbb598c3f6ed948b7dbaa7d7c71909566623670a6ac211c6c033f3185340",
+    "static/index.html": "e4c9d42381ed72b06034cd469d69adf13b8c76778ab6774181098b07c984af3e",
+    "static/styles.css": "6cdb9447b385182628c1b73fdb141b501e9aaa30f26d28bcc74829ae1854f44a",
+    "studio_browser.py": "1294da619af34fc2dd7198b574bc517acf934cc4fce920ca850a724327e4b58d",
+    "studio_live.py": "4fc7a4a937a2e216453241ccc5a08f8da0c256631c350431394e01dc102cc971",
+    "studio_matrix.py": "a5cedc9d505e88d2cfcd1b5ceaf3203ef1384bef07867b501bf1d293f0914c17",
+    "studio_stress.py": "311bb400abba3373bf5da366ecdc100e6928a88c23b7fa114086f05d5c4d7387",
+    "tests/test_agent.py": "a3084ed99274126560873a0d6eb5ea61e47ad5b4e5ae2fe338ddb3cce8601e31",
+    "tests/test_compact.py": "5854dd4cd4ee2caa8f46fae96f89b7c8f8ba176978192aa856dcf24dbcd00f23",
+    "tests/test_connections.py": "2141f3219d069e498cd8f68760e20e0d7f544f171d292257d9a4583f1ccf07e6",
+    "tests/test_continuation.py": "ccfb55d3e79c29e0180c8957f0c5fe7126923174c39f9c80a102ef8a5c8b65d7",
+    "tests/test_engine.py": "d9e81288f92794e30c3a81fbf09191f696fda7afdb966a50a97bec9394f92e42",
+    "tests/test_evaluator.py": "64c5cec05b651e3f388d1207718809a35b087786f23ed4247d751a0f45f9d2df",
+    "tests/test_fault_campaign.py": "e9f2ae8a8a7c9104d6a99e0772d7c35793d959f83b66a94f82e721f615761682",
+    "tests/test_final_review.py": "25914a8e364a8588e42dd4a2bf0f12fc4484a0feb975873540a2f2fd56702e9d",
+    "tests/test_fixtures.py": "0651a63c2e23dff65b0871aeac6f4921b0678bd874c34d0b2eeb20ab3c3750f4",
+    "tests/test_gateway.py": "b6cde0161b8bcf8f3c233d7948053b28619f85f69e8d4d8682f2bfc9b9eb0765",
+    "tests/test_judge_journey.py": "8d1b9c19a84217ea2f425dcb907f1d25852e46cee32a1c3f9691e279657df6a6",
+    "tests/test_mcp_stdio.py": "82692099a244b1843952ad9055e922fef45e0b28211299a8ab76987a7a468c21",
+    "tests/test_policy_coverage.py": "fce9b1c17f3a6ed97ff5324c023dd45e141e2b55f32870fd068af71f13e4b1a7",
+    "tests/test_precision.py": "3c680261ade76cacf1eaa60a5d92364369c0a9e288da9f964203a9b1879349a0",
+    "tests/test_probe.py": "df3820cc386ef4293b09c803ab7287bc255d428986d494af64347c8ebaeb7b27",
+    "tests/test_provider_session.py": "974a119d0fff29260fadd2cf3039309532f9e6019f91e0b882b175f68993f011",
+    "tests/test_providers.py": "a25e6d04b9755b809d3dcbf2ee227e43c1155ca5096940700ba2ad95ba64bd9c",
+    "tests/test_ranking.py": "21de34b2493ee0cc508fde25706a476b3241f86e682d57dc36cd0b0f0da6c303",
+    "tests/test_research.py": "aa62702cee73a6b2376e7bfc2cd01429825cf33fcfa81b07e9e31448800fb80d",
+    "tests/test_research_integration.py": "51cd216993fd51c4454e3ca7ab25ff1e45f1d982ddb9d13d55f3bc3152f68521",
+    "tests/test_research_routes.py": "50113a8a88c2e275a31a89389984ecdd19367a76be95e4328240d694c4f28b3f",
+    "tests/test_review.py": "38b4e1757ff322686f225333de1c7cf123dad6298c0baa72bb28cd3fa6319eeb",
+    "tests/test_revision.py": "2779f30167fc0e6574869f24b2e9d6681375e385254328c1b04e9b0777be24f4",
+    "tests/test_safety_integration.py": "f0e6e86beaa4905d8aca406e7990461b448e6a1182f28dd19599059509086278",
+    "tests/test_server.py": "a6f946f468d3aebb098797b68fbdfbb4abe7668049449627a24b825f6e1a1940",
+    "tests/test_studio_release.py": "0ff867c24a8dff0573a44bb319d9e04dbc33147869eb8a189e42f866948c9246",
+    "tests/test_studio_stress.py": "e5695bfa67e8a1a0de0e500812c5a321130cec69a1f00b6cc5f81ed9386dfcc0",
+    "tests/test_supplied.py": "2042540a9ea76789224b720e7f8f94e3265f2fcee4b6c98d9a9666287cc166c2",
+    "train_agent.py": "6b7ec4446bb0b0dd80cb0743d26fe6eba084a5e3de07b96bd1cf2e07fdc7887a",
+    "trial_cards.py": "aede6deabcb964e0cd6eb0d2aeb3353ed8f48644df1285f078acd073d6541095",
+    "verify.py": "e514efc66201c6184963f831164877d2fea825be5f95cbcd6c019baf1ff1c8bf"
+  }
+}

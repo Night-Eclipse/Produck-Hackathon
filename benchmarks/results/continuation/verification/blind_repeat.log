@@ -1,0 +1,129 @@
+{
+  "scope": "Same-team synthetic policy review, fixture retrieval only. No API requests.",
+  "input_sha256": "db2cdcabd9a53115b5636524b5032df7289367fca87fa2623876677484808b5f",
+  "source_sha256": {
+    "engine.py": "c996cf4d69bb784b7d658b36caeb6125f276fa242ba00c48456b75c7781ca9c6",
+    "research.py": "184125ed7e30ce003f54239c8e0a7a8a7e8eaf19c016b165b2ba3139ef732840",
+    "policy_eval.py": "e43e203ff649e8c23ca404780b8fd5ce01bf3d91f6741d857e6602c8af864175",
+    "server.py": "a69c0c4a3a17c79defcde16b20d5589ec39a377a77a37fd5d45ac829a62abc89"
+  },
+  "cases": 10,
+  "states_matched": 10,
+  "calculations_matched": 10,
+  "quotes_required": 16,
+  "quotes_missed": 0,
+  "findings": 22,
+  "exact": 22,
+  "rows": [
+    {
+      "id": "blind-billing-01",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "blind-billing-02",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 1,
+      "exact": 1,
+      "findings": 1
+    },
+    {
+      "id": "blind-billing-03",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": "$168.00",
+      "minimum": "$168.00",
+      "missed": [],
+      "required": 2,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "blind-billing-04",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "blind-billing-05",
+      "expected": "conflict",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 2,
+      "findings": 2
+    },
+    {
+      "id": "blind-billing-06",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 2,
+      "findings": 2
+    },
+    {
+      "id": "blind-billing-07",
+      "expected": "insufficient",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 1,
+      "exact": 2,
+      "findings": 2
+    },
+    {
+      "id": "blind-billing-08",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 4,
+      "findings": 4
+    },
+    {
+      "id": "blind-billing-09",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 2,
+      "findings": 2
+    },
+    {
+      "id": "blind-billing-10",
+      "expected": "insufficient",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 0,
+      "exact": 0,
+      "findings": 0
+    }
+  ]
+}

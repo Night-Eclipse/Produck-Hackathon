@@ -1,0 +1,377 @@
+{
+  "time": "2027-01-01T12:09:26.068838+00:00",
+  "routes": {
+    "tavily": true,
+    "exa": true,
+    "firecrawl": true
+  },
+  "disconnected": true,
+  "source_sha256": {
+    "providers.py": "def44edb35f400272a96530614896b8c119a521ae9d7d27eae0e320c7acd6b09",
+    "connections.py": "a9eca18a0f83b81ef9a12734ad2edd73cbd2e03b48f33b3f867929fa54631bf9",
+    "server.py": "a69c0c4a3a17c79defcde16b20d5589ec39a377a77a37fd5d45ac829a62abc89",
+    "engine.py": "c996cf4d69bb784b7d658b36caeb6125f276fa242ba00c48456b75c7781ca9c6",
+    "research.py": "184125ed7e30ce003f54239c8e0a7a8a7e8eaf19c016b165b2ba3139ef732840",
+    "agent.py": "ff5e7ba58d5549f7326c6fc667e509edb6eed229a563d3a5baee7e38718ebd58",
+    "agent_weights.json": "92d214f9f28424ca794a901355a49924157c8b78365ad2a7c0f90566756a3be4"
+  },
+  "scope": "Public documentation via browser-session API. Cost unknown. Exactness concerns wording only.",
+  "rows": [
+    {
+      "case": "github",
+      "route": "tavily",
+      "status": "ok",
+      "calls": 2,
+      "elapsed_ms": 10172,
+      "primary": true,
+      "exact": 3,
+      "findings": 3,
+      "review": "review_required",
+      "next_step": {
+        "topic": "refund",
+        "action": "inspect",
+        "source": "mlp"
+      },
+      "issues": [
+        {
+          "label": "Minimum term",
+          "cited": false
+        },
+        {
+          "label": "Cancellation",
+          "cited": true
+        },
+        {
+          "label": "Refund",
+          "cited": true
+        }
+      ],
+      "trace": [
+        {
+          "phase": "discover",
+          "provider": "tavily",
+          "status": "ok",
+          "elapsed_ms": 1672
+        },
+        {
+          "phase": "search",
+          "provider": "tavily",
+          "status": "ok",
+          "elapsed_ms": 2220
+        },
+        {
+          "phase": "discover",
+          "provider": "firecrawl",
+          "status": "ok",
+          "elapsed_ms": 3205
+        },
+        {
+          "phase": "extract",
+          "provider": "firecrawl",
+          "status": "ok",
+          "elapsed_ms": 2284
+        }
+      ]
+    },
+    {
+      "case": "slack",
+      "route": "tavily",
+      "status": "ok",
+      "calls": 2,
+      "elapsed_ms": 9596,
+      "primary": true,
+      "exact": 4,
+      "findings": 4,
+      "review": "review_required",
+      "next_step": {
+        "topic": "refund",
+        "action": "inspect",
+        "source": "mlp"
+      },
+      "issues": [
+        {
+          "label": "Minimum term",
+          "cited": false
+        },
+        {
+          "label": "Cancellation",
+          "cited": true
+        },
+        {
+          "label": "Refund",
+          "cited": true
+        }
+      ],
+      "trace": [
+        {
+          "phase": "discover",
+          "provider": "tavily",
+          "status": "ok",
+          "elapsed_ms": 1379
+        },
+        {
+          "phase": "search",
+          "provider": "tavily",
+          "status": "ok",
+          "elapsed_ms": 3538
+        },
+        {
+          "phase": "discover",
+          "provider": "firecrawl",
+          "status": "ok",
+          "elapsed_ms": 1544
+        },
+        {
+          "phase": "extract",
+          "provider": "firecrawl",
+          "status": "ok",
+          "elapsed_ms": 2246
+        }
+      ]
+    },
+    {
+      "case": "adobe",
+      "route": "tavily",
+      "status": "ok",
+      "calls": 2,
+      "elapsed_ms": 9771,
+      "primary": true,
+      "exact": 4,
+      "findings": 4,
+      "review": "review_required",
+      "next_step": {
+        "topic": "refund",
+        "action": "inspect",
+        "source": "mlp"
+      },
+      "issues": [
+        {
+          "label": "Monthly price",
+          "cited": false
+        },
+        {
+          "label": "Annual price",
+          "cited": false
+        },
+        {
+          "label": "Minimum term",
+          "cited": true
+        },
+        {
+          "label": "Cancellation",
+          "cited": true
+        },
+        {
+          "label": "Refund",
+          "cited": true
+        }
+      ],
+      "trace": [
+        {
+          "phase": "discover",
+          "provider": "tavily",
+          "status": "ok",
+          "elapsed_ms": 1674
+        },
+        {
+          "phase": "search",
+          "provider": "tavily",
+          "status": "ok",
+          "elapsed_ms": 2047
+        },
+        {
+          "phase": "discover",
+          "provider": "firecrawl",
+          "status": "ok",
+          "elapsed_ms": 2416
+        },
+        {
+          "phase": "extract",
+          "provider": "firecrawl",
+          "status": "ok",
+          "elapsed_ms": 2871
+        }
+      ]
+    },
+    {
+      "case": "github",
+      "route": "exa",
+      "status": "ok",
+      "calls": 2,
+      "elapsed_ms": 9467,
+      "primary": true,
+      "exact": 2,
+      "findings": 2,
+      "review": "review_required",
+      "next_step": {
+        "topic": "refund",
+        "action": "inspect",
+        "source": "mlp"
+      },
+      "issues": [
+        {
+          "label": "Minimum term",
+          "cited": false
+        },
+        {
+          "label": "Cancellation",
+          "cited": true
+        },
+        {
+          "label": "Refund",
+          "cited": true
+        }
+      ],
+      "trace": [
+        {
+          "phase": "discover",
+          "provider": "exa",
+          "status": "ok",
+          "elapsed_ms": 1561
+        },
+        {
+          "phase": "search",
+          "provider": "exa",
+          "status": "ok",
+          "elapsed_ms": 2548
+        },
+        {
+          "phase": "discover",
+          "provider": "firecrawl",
+          "status": "ok",
+          "elapsed_ms": 1690
+        },
+        {
+          "phase": "extract",
+          "provider": "firecrawl",
+          "status": "ok",
+          "elapsed_ms": 2866
+        }
+      ]
+    },
+    {
+      "case": "slack",
+      "route": "exa",
+      "status": "ok",
+      "calls": 2,
+      "elapsed_ms": 9831,
+      "primary": true,
+      "exact": 3,
+      "findings": 3,
+      "review": "review_required",
+      "next_step": {
+        "topic": "refund",
+        "action": "inspect",
+        "source": "mlp"
+      },
+      "issues": [
+        {
+          "label": "Minimum term",
+          "cited": false
+        },
+        {
+          "label": "Cancellation",
+          "cited": true
+        },
+        {
+          "label": "Refund",
+          "cited": true
+        }
+      ],
+      "trace": [
+        {
+          "phase": "discover",
+          "provider": "exa",
+          "status": "ok",
+          "elapsed_ms": 2082
+        },
+        {
+          "phase": "search",
+          "provider": "exa",
+          "status": "ok",
+          "elapsed_ms": 2408
+        },
+        {
+          "phase": "discover",
+          "provider": "firecrawl",
+          "status": "ok",
+          "elapsed_ms": 2210
+        },
+        {
+          "phase": "extract",
+          "provider": "firecrawl",
+          "status": "ok",
+          "elapsed_ms": 2124
+        }
+      ]
+    },
+    {
+      "case": "adobe",
+      "route": "exa",
+      "status": "ok",
+      "calls": 2,
+      "elapsed_ms": 12162,
+      "primary": true,
+      "exact": 4,
+      "findings": 4,
+      "review": "insufficient",
+      "next_step": {
+        "topic": "refund",
+        "action": "request",
+        "source": "mlp"
+      },
+      "issues": [
+        {
+          "label": "Monthly price",
+          "cited": false
+        },
+        {
+          "label": "Annual price",
+          "cited": false
+        },
+        {
+          "label": "Minimum term",
+          "cited": false
+        },
+        {
+          "label": "Cancellation",
+          "cited": true
+        },
+        {
+          "label": "Refund",
+          "cited": false
+        },
+        {
+          "label": "Fees",
+          "cited": true
+        }
+      ],
+      "trace": [
+        {
+          "phase": "discover",
+          "provider": "exa",
+          "status": "ok",
+          "elapsed_ms": 3898
+        },
+        {
+          "phase": "search",
+          "provider": "exa",
+          "status": "ok",
+          "elapsed_ms": 2541
+        },
+        {
+          "phase": "discover",
+          "provider": "firecrawl",
+          "status": "ok",
+          "elapsed_ms": 2073
+        },
+        {
+          "phase": "extract",
+          "provider": "firecrawl",
+          "status": "ok",
+          "elapsed_ms": 2562
+        }
+      ]
+    }
+  ]
+}

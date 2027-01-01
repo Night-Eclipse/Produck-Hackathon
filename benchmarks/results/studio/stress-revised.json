@@ -1,0 +1,63 @@
+{
+  "benchmark": "proofsearch-studio-offline-stress-v1",
+  "deterministic_inputs": true,
+  "network_used": false,
+  "case_count": 240,
+  "integrity": {
+    "evidence": 510,
+    "exact_citations": 510,
+    "tamper_rejections": 510,
+    "valid_bundles": 240,
+    "invalid_bundle_rejections": 240
+  },
+  "retrieval": {
+    "cases": 240,
+    "evidence_records": 510,
+    "documents_represented": 360,
+    "positive_cases_with_evidence": 60,
+    "unicode_offset_checks": 510,
+    "limit_checks": 240,
+    "local_provider_calls": 0
+  },
+  "outcome": {
+    "cases": 240,
+    "expected_calculation_cases": 60,
+    "calculations_returned": 60,
+    "expected_suppression_cases": 180,
+    "suppressed_calculations": 180,
+    "outcome_matches": 240,
+    "price_checks": 60,
+    "price_matches": 60,
+    "outcome_mismatches": []
+  },
+  "strata": {
+    "positive": {
+      "cases": 60,
+      "evidence_records": 135,
+      "calculations": 60
+    },
+    "missing": {
+      "cases": 60,
+      "evidence_records": 120,
+      "calculations": 0
+    },
+    "ambiguous": {
+      "cases": 60,
+      "evidence_records": 120,
+      "calculations": 0
+    },
+    "hostile": {
+      "cases": 60,
+      "evidence_records": 135,
+      "calculations": 0
+    }
+  },
+  "validation": {
+    "checks": 11,
+    "expected_accepts": 2,
+    "expected_rejects": 9,
+    "matches": 11,
+    "mismatches": []
+  },
+  "elapsed_seconds": 0.378
+}

@@ -1,0 +1,17 @@
+services:
+  proofsearch:
+    build: .
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      PROOFSEARCH_DAILY_CALL_LIMIT: "${PROOFSEARCH_DAILY_CALL_LIMIT:-100}"
+      PROOFSEARCH_REQUEST_CALL_LIMIT: "${PROOFSEARCH_REQUEST_CALL_LIMIT:-2}"
+    volumes:
+      - allowance:/var/lib/proofsearch
+    read_only: true
+    tmpfs:
+      - /tmp:mode=1777,size=128m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+volumes:
+  allowance:

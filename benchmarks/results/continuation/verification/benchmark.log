@@ -1,0 +1,11 @@
+Wrote JSON report: <verification>/benchmark/report.json
+Wrote Markdown report: <verification>/benchmark/report.md
+[cases] 24 cases:
+  full_pages: recall=1.000, mrr=0.935, integrity=1.000, budget_ok=1.000, mean_chars=119.9
+  bm25_chunks: recall=1.000, mrr=0.913, integrity=1.000, budget_ok=1.000, mean_chars=117.7
+  real_engine: recall=0.870, mrr=0.848, integrity=1.000, budget_ok=1.000, mean_chars=88.3
+[holdout] 12 cases:
+  full_pages: recall=1.000, mrr=0.955, integrity=1.000, budget_ok=1.000, mean_chars=115.2
+  bm25_chunks: recall=1.000, mrr=0.909, integrity=1.000, budget_ok=1.000, mean_chars=115.2
+  real_engine: recall=0.909, mrr=0.909, integrity=1.000, budget_ok=1.000, mean_chars=80.5
+[negative_self_checks] 10/10 passed

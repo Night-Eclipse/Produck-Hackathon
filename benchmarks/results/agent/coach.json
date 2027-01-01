@@ -1,0 +1,94 @@
+{
+  "adaptation": {
+    "scope": "Controlled correction of seven invented labels. Near variants add one word. No model retraining.",
+    "passed": true,
+    "cleared": true,
+    "rows": [
+      {
+        "phrase": "blue ledger line",
+        "topic": "price",
+        "before": null,
+        "correction": true,
+        "repeat": true,
+        "neighbor": true,
+        "isolated": true,
+        "withheld": true
+      },
+      {
+        "phrase": "green calendar strip",
+        "topic": "term",
+        "before": null,
+        "correction": true,
+        "repeat": true,
+        "neighbor": true,
+        "isolated": true,
+        "withheld": true
+      },
+      {
+        "phrase": "open door workflow",
+        "topic": "cancel",
+        "before": null,
+        "correction": true,
+        "repeat": true,
+        "neighbor": true,
+        "isolated": true,
+        "withheld": true
+      },
+      {
+        "phrase": "orange return envelope",
+        "topic": "refund",
+        "before": null,
+        "correction": true,
+        "repeat": true,
+        "neighbor": true,
+        "isolated": true,
+        "withheld": true
+      },
+      {
+        "phrase": "silver invoice margin",
+        "topic": "fees",
+        "before": null,
+        "correction": true,
+        "repeat": true,
+        "neighbor": true,
+        "isolated": true,
+        "withheld": true
+      },
+      {
+        "phrase": "white calendar circle",
+        "topic": "renewal",
+        "before": null,
+        "correction": true,
+        "repeat": true,
+        "neighbor": true,
+        "isolated": true,
+        "withheld": true
+      },
+      {
+        "phrase": "purple appendix flag",
+        "topic": "exceptions",
+        "before": null,
+        "correction": true,
+        "repeat": true,
+        "neighbor": true,
+        "isolated": true,
+        "withheld": true
+      }
+    ]
+  },
+  "policy": {
+    "scope": "Eight existing visible synthetic sets, regression only.",
+    "count": 123,
+    "correct": 119,
+    "missed_states": [
+      "sealed-11",
+      "independent-01",
+      "independent-02",
+      "independent-08"
+    ],
+    "excerpts": 325,
+    "missed": 1,
+    "findings": 328,
+    "exact": 328
+  }
+}

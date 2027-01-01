@@ -1,0 +1,222 @@
+{
+  "campaign": "produck-offline-faults-v1",
+  "cases": [
+    {
+      "attempts": 2,
+      "calls": 2,
+      "case": "happy_path",
+      "evidence_count": 1,
+      "failures": [],
+      "ledger_count": 2,
+      "overshoot": false,
+      "primary": true,
+      "review_state": "review_required",
+      "status": "ok",
+      "trace_phases": [
+        "discover",
+        "search",
+        "discover",
+        "extract"
+      ]
+    },
+    {
+      "attempts": 2,
+      "calls": 2,
+      "case": "exa_first",
+      "evidence_count": 1,
+      "failures": [],
+      "ledger_count": 2,
+      "overshoot": false,
+      "primary": true,
+      "review_state": "review_required",
+      "status": "ok",
+      "trace_phases": [
+        "discover",
+        "search",
+        "discover",
+        "extract"
+      ]
+    },
+    {
+      "attempts": 0,
+      "calls": 0,
+      "case": "auth_failure",
+      "evidence_count": 0,
+      "failures": [
+        "Produck credential unavailable"
+      ],
+      "ledger_count": 0,
+      "overshoot": false,
+      "primary": false,
+      "review_state": "insufficient",
+      "status": "failed",
+      "trace_phases": []
+    },
+    {
+      "attempts": 1,
+      "calls": 1,
+      "case": "http_401",
+      "evidence_count": 0,
+      "failures": [
+        "MCP HTTP 401"
+      ],
+      "ledger_count": 1,
+      "overshoot": false,
+      "primary": false,
+      "review_state": "insufficient",
+      "status": "failed",
+      "trace_phases": [
+        "discover",
+        "search"
+      ]
+    },
+    {
+      "attempts": 2,
+      "calls": 2,
+      "case": "fallback_502",
+      "evidence_count": 1,
+      "failures": [
+        "Primary page extraction skipped by provider-call allowance or deadline"
+      ],
+      "ledger_count": 2,
+      "overshoot": false,
+      "primary": false,
+      "review_state": "insufficient",
+      "status": "partial",
+      "trace_phases": [
+        "discover",
+        "search",
+        "fallback",
+        "discover",
+        "search",
+        "extract"
+      ]
+    },
+    {
+      "attempts": 1,
+      "calls": 1,
+      "case": "malformed",
+      "evidence_count": 0,
+      "failures": [
+        "MCP missing results"
+      ],
+      "ledger_count": 1,
+      "overshoot": false,
+      "primary": false,
+      "review_state": "insufficient",
+      "status": "failed",
+      "trace_phases": [
+        "discover",
+        "search"
+      ]
+    },
+    {
+      "attempts": 2,
+      "calls": 2,
+      "case": "partial_extraction",
+      "evidence_count": 1,
+      "failures": [
+        "Partial extraction rejected"
+      ],
+      "ledger_count": 2,
+      "overshoot": false,
+      "primary": false,
+      "review_state": "insufficient",
+      "status": "partial",
+      "trace_phases": [
+        "discover",
+        "search",
+        "discover",
+        "extract"
+      ]
+    },
+    {
+      "attempts": 1,
+      "calls": 1,
+      "case": "wrong_search_host",
+      "evidence_count": 0,
+      "failures": [
+        "No eligible exact-host results"
+      ],
+      "ledger_count": 1,
+      "overshoot": false,
+      "primary": false,
+      "review_state": "insufficient",
+      "status": "failed",
+      "trace_phases": [
+        "discover",
+        "search"
+      ]
+    },
+    {
+      "attempts": 2,
+      "calls": 2,
+      "case": "wrong_extract_host",
+      "evidence_count": 1,
+      "failures": [
+        "Extraction host mismatch"
+      ],
+      "ledger_count": 2,
+      "overshoot": false,
+      "primary": false,
+      "review_state": "insufficient",
+      "status": "partial",
+      "trace_phases": [
+        "discover",
+        "search",
+        "discover",
+        "extract"
+      ]
+    },
+    {
+      "attempts": 0,
+      "calls": 0,
+      "case": "deadline",
+      "evidence_count": 0,
+      "failures": [
+        "MCP deadline exceeded"
+      ],
+      "ledger_count": 0,
+      "overshoot": false,
+      "primary": false,
+      "review_state": "insufficient",
+      "status": "failed",
+      "trace_phases": []
+    },
+    {
+      "attempts": 0,
+      "calls": 0,
+      "case": "cancelled",
+      "evidence_count": 0,
+      "failures": [
+        "Search cancelled"
+      ],
+      "ledger_count": 0,
+      "overshoot": false,
+      "primary": false,
+      "review_state": "insufficient",
+      "status": "failed",
+      "trace_phases": []
+    },
+    {
+      "attempts": 0,
+      "calls": 0,
+      "case": "budget_disabled",
+      "evidence_count": 0,
+      "failures": [
+        "Daily provider attempt allowance exhausted or unavailable"
+      ],
+      "ledger_count": 0,
+      "overshoot": false,
+      "primary": false,
+      "review_state": "insufficient",
+      "status": "failed",
+      "trace_phases": [
+        "discover",
+        "search"
+      ]
+    }
+  ],
+  "command": "python3 tests/test_fault_campaign.py --record",
+  "transport": "mocked; no network"
+}

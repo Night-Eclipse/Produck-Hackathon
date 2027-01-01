@@ -1,0 +1,294 @@
+{"query":"What does the plan cost each month?","topic":"price"}
+{"query":"Could you tell me the monthly subscription rate?","topic":"price"}
+{"query":"How much would I pay for one month of membership?","topic":"price"}
+{"query":"What's the advertised price for the basic plan?","topic":"price"}
+{"query":"Is the yearly option cheaper, and what is its total price?","topic":"price"}
+{"query":"How much is an annual subscription upfront?","topic":"price"}
+{"query":"Show me the monthly and annual rates side by side.","topic":"price"}
+{"query":"What is the listed cost of the premium tier?","topic":"price"}
+{"query":"I just want to know the regular monthly charge.","topic":"price"}
+{"query":"How many dollars is the subscription per year?","topic":"price"}
+{"query":"What rate do you advertise for a twelve-month plan?","topic":"price"}
+{"query":"Is there a lower price if I pay annually?","topic":"price"}
+{"query":"What's the sticker price for the family membership?","topic":"price"}
+{"query":"Can you break down the subscription price by month?","topic":"price"}
+{"query":"How much will my card be billed every month for this tier?","topic":"price"}
+{"query":"What is the current yearly cost of access?","topic":"price"}
+{"query":"I'm comparing plans; what's the monthly fee for Plus?","topic":"price"}
+{"query":"Tell me the advertised annual amount, please.","topic":"price"}
+{"query":"How pricey is the standard membership per month?","topic":"price"}
+{"query":"What's the subscription's per-month rate before any extras?","topic":"price"}
+{"query":"What would twelve months of the service cost in total?","topic":"price"}
+{"query":"Do you list a monthly price anywhere?","topic":"price"}
+{"query":"What is the base cost for a year of service?","topic":"price"}
+{"query":"I need the current monthly and yearly prices.","topic":"price"}
+{"query":"How much is the student plan each month?","topic":"price"}
+{"query":"What's the advertised cost of the annual package?","topic":"price"}
+{"query":"Can I see the subscription rates for each billing period?","topic":"price"}
+{"query":"What's the charge for a single month, not including add-ons?","topic":"price"}
+{"query":"How much do you bill annually for the pro membership?","topic":"price"}
+{"query":"Does the basic tier have a monthly rate?","topic":"price"}
+{"query":"What is the yearly subscription price after the introductory offer?","topic":"price"}
+{"query":"Just checking the cost: what do I pay per month?","topic":"price"}
+{"query":"How long am I required to keep this subscription?","topic":"term"}
+{"query":"Is there a minimum commitment period?","topic":"term"}
+{"query":"Do I have to sign up for a full year?","topic":"term"}
+{"query":"What's the shortest subscription term you offer?","topic":"term"}
+{"query":"Am I locked in for a set number of months?","topic":"term"}
+{"query":"Does this membership require a twelve-month contract?","topic":"term"}
+{"query":"How long does my initial agreement run?","topic":"term"}
+{"query":"Can I choose a one-month term, or is there a longer minimum?","topic":"term"}
+{"query":"What's the required length of the plan?","topic":"term"}
+{"query":"Is there a commitment beyond the first billing cycle?","topic":"term"}
+{"query":"I want to know how many months I'm signing up for.","topic":"term"}
+{"query":"Are subscribers obligated to stay for a minimum number of days?","topic":"term"}
+{"query":"Does the annual plan mean I'm committed for the whole year?","topic":"term"}
+{"query":"What is the contract duration for this tier?","topic":"term"}
+{"query":"Can I subscribe without agreeing to a long-term commitment?","topic":"term"}
+{"query":"Is this a month-to-month arrangement or a fixed term?","topic":"term"}
+{"query":"How many months does the introductory commitment last?","topic":"term"}
+{"query":"What's the minimum period before I can leave?","topic":"term"}
+{"query":"Do I need to maintain the account for a full billing year?","topic":"term"}
+{"query":"Is there a mandatory subscription duration?","topic":"term"}
+{"query":"How long is the initial membership period?","topic":"term"}
+{"query":"Would I be agreeing to a six-month minimum?","topic":"term"}
+{"query":"Does the plan have a fixed end date or a required term?","topic":"term"}
+{"query":"Are there any minimum months attached to this offer?","topic":"term"}
+{"query":"I don't want to get stuck; what's the minimum stay?","topic":"term"}
+{"query":"What commitment length applies to the standard package?","topic":"term"}
+{"query":"Is the service offered on a rolling monthly basis?","topic":"term"}
+{"query":"How long must a new customer remain enrolled?","topic":"term"}
+{"query":"Can I buy just one month, with no longer obligation?","topic":"term"}
+{"query":"What's the minimum subscription term in the agreement?","topic":"term"}
+{"query":"Does the trial turn into a required multi-month contract?","topic":"term"}
+{"query":"How long am I on the hook under this membership?","topic":"term"}
+{"query":"How do I cancel my membership?","topic":"cancel"}
+{"query":"What's the process for ending my subscription?","topic":"cancel"}
+{"query":"Can you close my account today?","topic":"cancel"}
+{"query":"Where do I go to terminate the service?","topic":"cancel"}
+{"query":"I want to stop the plan; what steps should I take?","topic":"cancel"}
+{"query":"Can I cancel from the app, or do I need to call?","topic":"cancel"}
+{"query":"How can I discontinue my subscription before next month?","topic":"cancel"}
+{"query":"Please explain how to end my membership.","topic":"cancel"}
+{"query":"If I cancel now, when does access stop?","topic":"cancel"}
+{"query":"Does cancellation take effect immediately or at the billing date?","topic":"cancel"}
+{"query":"What's the effective date when I submit a cancellation?","topic":"cancel"}
+{"query":"I need to quit this service. Can I do it online?","topic":"cancel"}
+{"query":"How do subscribers terminate their accounts?","topic":"cancel"}
+{"query":"Can you tell me where the unsubscribe option is?","topic":"cancel"}
+{"query":"If I end the plan today, can I keep using it through the month?","topic":"cancel"}
+{"query":"How do I request that my enrollment be stopped?","topic":"cancel"}
+{"query":"What's the proper way to withdraw from the membership?","topic":"cancel"}
+{"query":"Do I have to email support to cancel, or is there a self-serve option?","topic":"cancel"}
+{"query":"I want to shut off auto-billing by ending the subscription; how?","topic":"cancel"}
+{"query":"When will my account be deactivated after I ask to cancel?","topic":"cancel"}
+{"query":"How do I rescind my subscription?","topic":"cancel"}
+{"query":"Can I terminate the contract through my account settings?","topic":"cancel"}
+{"query":"What's the cutoff to cancel before another payment is taken?","topic":"cancel"}
+{"query":"Help me stop my membership from continuing.","topic":"cancel"}
+{"query":"If I cancel midway through the month, what happens to service access?","topic":"cancel"}
+{"query":"Is there a cancellation form I need to submit?","topic":"cancel"}
+{"query":"Can I end the plan by chatting with an agent?","topic":"cancel"}
+{"query":"I signed up by mistake; how can I cancel the account?","topic":"cancel"}
+{"query":"What happens to my subscription when I request termination?","topic":"cancel"}
+{"query":"How do I turn off this membership for good?","topic":"cancel"}
+{"query":"Does cancellation happen as soon as I confirm it?","topic":"cancel"}
+{"query":"Where can I submit a request to discontinue my plan?","topic":"cancel"}
+{"query":"Can I get my money back for the unused part of the subscription?","topic":"refund"}
+{"query":"What's your refund policy if I paid for a year?","topic":"refund"}
+{"query":"I was charged yesterday; can that payment be reimbursed?","topic":"refund"}
+{"query":"Will you return the unused months' cost?","topic":"refund"}
+{"query":"How do I request a refund for my membership payment?","topic":"refund"}
+{"query":"Are subscription fees refundable after I stop the service?","topic":"refund"}
+{"query":"Can I receive a prorated reimbursement for unused time?","topic":"refund"}
+{"query":"When should I expect the returned funds to show up?","topic":"refund"}
+{"query":"Do you refund accidental duplicate charges?","topic":"refund"}
+{"query":"I canceled, but I'm asking whether the remaining balance gets refunded.","topic":"refund"}
+{"query":"Could you reimburse me for the last billing cycle?","topic":"refund"}
+{"query":"Is there a money-back period for new subscribers?","topic":"refund"}
+{"query":"Can the annual payment be returned if I change my mind?","topic":"refund"}
+{"query":"What are the rules for getting subscription money back?","topic":"refund"}
+{"query":"Do you issue a partial refund when someone leaves early?","topic":"refund"}
+{"query":"I never used the plan; can I get my payment back?","topic":"refund"}
+{"query":"How long does a reimbursement take to process?","topic":"refund"}
+{"query":"Would I qualify for repayment of the unused portion?","topic":"refund"}
+{"query":"Please explain how to claim a refund for this charge.","topic":"refund"}
+{"query":"Can I have the enrollment payment returned to my card?","topic":"refund"}
+{"query":"Are mistaken purchases eligible for a refund?","topic":"refund"}
+{"query":"I canceled before using anything; can you return the charge?","topic":"refund"}
+{"query":"Is the first month refundable if the service isn't a fit?","topic":"refund"}
+{"query":"Will I be reimbursed for time remaining after cancellation?","topic":"refund"}
+{"query":"Can you reverse the annual subscription payment?","topic":"refund"}
+{"query":"What should I do to get a refund approved?","topic":"refund"}
+{"query":"Do you return money when a plan is canceled during its term?","topic":"refund"}
+{"query":"Could I get back what I paid for the unused days?","topic":"refund"}
+{"query":"Is a refund available for an unintended renewal charge?","topic":"refund"}
+{"query":"How much of my payment can be reimbursed if I leave now?","topic":"refund"}
+{"query":"I need a refund for the charge that just posted.","topic":"refund"}
+{"query":"Are there extra fees on top of the advertised subscription price?","topic":"fees"}
+{"query":"Do you charge a setup or activation fee?","topic":"fees"}
+{"query":"Is there a penalty if I leave before the term ends?","topic":"fees"}
+{"query":"What additional costs should I expect at signup?","topic":"fees"}
+{"query":"Will canceling early trigger an exit charge?","topic":"fees"}
+{"query":"Are taxes or service fees added to the listed rate?","topic":"fees"}
+{"query":"Is there a late payment penalty?","topic":"fees"}
+{"query":"Does the plan have any hidden charges?","topic":"fees"}
+{"query":"How much is the early termination fee?","topic":"fees"}
+{"query":"Do I pay extra for account setup?","topic":"fees"}
+{"query":"Are there transaction charges when my card is billed?","topic":"fees"}
+{"query":"What penalties apply if I break the agreement early?","topic":"fees"}
+{"query":"Is a reactivation charge applied if I come back?","topic":"fees"}
+{"query":"Are there any one-time costs beyond the monthly price?","topic":"fees"}
+{"query":"What does the cancellation penalty amount to?","topic":"fees"}
+{"query":"Is there a fee for switching to another tier?","topic":"fees"}
+{"query":"Do you add a processing charge to payments?","topic":"fees"}
+{"query":"If I cancel before renewal, will I owe an extra penalty?","topic":"fees"}
+{"query":"Are there administrative charges for this membership?","topic":"fees"}
+{"query":"Is early exit free, or is there a charge?","topic":"fees"}
+{"query":"Does the advertised amount include all mandatory surcharges?","topic":"fees"}
+{"query":"What extra costs come with ending a contract early?","topic":"fees"}
+{"query":"Will a failed payment incur a penalty?","topic":"fees"}
+{"query":"Is there a fee to transfer my subscription to someone else?","topic":"fees"}
+{"query":"Do I have to pay an enrollment charge in addition to the rate?","topic":"fees"}
+{"query":"Are there cancellation charges separate from any refund decision?","topic":"fees"}
+{"query":"How much is the account closing fee?","topic":"fees"}
+{"query":"Are there any surcharges for paying by card?","topic":"fees"}
+{"query":"What extra fees are due if I end the plan ahead of schedule?","topic":"fees"}
+{"query":"Do you charge for changing my billing details?","topic":"fees"}
+{"query":"Is the quoted price subject to a mandatory service charge?","topic":"fees"}
+{"query":"Does the subscription renew automatically when the current period ends?","topic":"renewal"}
+{"query":"Will my plan continue unless I opt out?","topic":"renewal"}
+{"query":"When does the membership renew?","topic":"renewal"}
+{"query":"Do you send a notice before charging me for another term?","topic":"renewal"}
+{"query":"How much advance warning do you give before renewal?","topic":"renewal"}
+{"query":"Is automatic renewal turned on by default?","topic":"renewal"}
+{"query":"Will my yearly plan roll over into another year?","topic":"renewal"}
+{"query":"Do I have to renew manually each month?","topic":"renewal"}
+{"query":"What happens when my subscription period expires?","topic":"renewal"}
+{"query":"Will you email me before the next renewal date?","topic":"renewal"}
+{"query":"Does the trial convert into a paid renewal automatically?","topic":"renewal"}
+{"query":"Can I disable recurring renewal for the next cycle?","topic":"renewal"}
+{"query":"Is my membership set to keep going after the first term?","topic":"renewal"}
+{"query":"How are subscribers notified that renewal is coming up?","topic":"renewal"}
+{"query":"What's the renewal schedule for this plan?","topic":"renewal"}
+{"query":"Will another payment be taken automatically at the end of the month?","topic":"renewal"}
+{"query":"Does the annual package renew on its own next year?","topic":"renewal"}
+{"query":"How many days before renewal do you alert customers?","topic":"renewal"}
+{"query":"Is there a reminder before a subscription rolls over?","topic":"renewal"}
+{"query":"What date will my next automatic renewal happen?","topic":"renewal"}
+{"query":"Can I choose not to continue when the current term finishes?","topic":"renewal"}
+{"query":"Does the service extend the contract automatically?","topic":"renewal"}
+{"query":"Are renewal reminders sent by email or text?","topic":"renewal"}
+{"query":"Will the plan renew at the end of the introductory period?","topic":"renewal"}
+{"query":"What do I need to do to renew for another year?","topic":"renewal"}
+{"query":"Does billing recur automatically after the first payment?","topic":"renewal"}
+{"query":"When will I hear about my upcoming membership renewal?","topic":"renewal"}
+{"query":"Can I stop the automatic rollover before the next term begins?","topic":"renewal"}
+{"query":"Is continuation automatic when my current subscription expires?","topic":"renewal"}
+{"query":"Do you notify me ahead of a recurring charge?","topic":"renewal"}
+{"query":"What is the default setting for subscription renewal?","topic":"renewal"}
+{"query":"Are students exempt from the usual minimum commitment?","topic":"exceptions"}
+{"query":"Can the early exit penalty be waived in special circumstances?","topic":"exceptions"}
+{"query":"Who qualifies for an exemption from the standard fee?","topic":"exceptions"}
+{"query":"Are there carveouts for customers deployed overseas?","topic":"exceptions"}
+{"query":"Does the policy make an exception for medical emergencies?","topic":"exceptions"}
+{"query":"Can a hardship case avoid the normal cancellation charge?","topic":"exceptions"}
+{"query":"Are nonprofit organizations exempt from this requirement?","topic":"exceptions"}
+{"query":"Is there a waiver available for people on military orders?","topic":"exceptions"}
+{"query":"Which users are excluded from the general rule?","topic":"exceptions"}
+{"query":"Does the standard term requirement have any exceptions?","topic":"exceptions"}
+{"query":"Could support waive the fee if the service is unavailable?","topic":"exceptions"}
+{"query":"Are family members of employees covered by a special exemption?","topic":"exceptions"}
+{"query":"Is the late charge waived for a first-time mistake?","topic":"exceptions"}
+{"query":"Do accessibility needs qualify someone for a policy exception?","topic":"exceptions"}
+{"query":"Are there circumstances where the usual refund rule doesn't apply?","topic":"exceptions"}
+{"query":"Can I request an exception to the regular eligibility criteria?","topic":"exceptions"}
+{"query":"Do students get a waiver of the enrollment requirement?","topic":"exceptions"}
+{"query":"Is there a hardship exemption from the minimum contract length?","topic":"exceptions"}
+{"query":"Does the rule exclude accounts held by public schools?","topic":"exceptions"}
+{"query":"Are customers in certain regions exempt from this policy?","topic":"exceptions"}
+{"query":"Can the renewal notice requirement be waived for business accounts?","topic":"exceptions"}
+{"query":"What special cases are carved out of the cancellation policy?","topic":"exceptions"}
+{"query":"If my account holder dies, is there an exception to the usual terms?","topic":"exceptions"}
+{"query":"Are first responders eligible for a fee waiver?","topic":"exceptions"}
+{"query":"Do disability accommodations create an exemption to the standard rule?","topic":"exceptions"}
+{"query":"Is the normal penalty waived if you discontinue service in my area?","topic":"exceptions"}
+{"query":"Are there any exceptions for a billing error caused by your system?","topic":"exceptions"}
+{"query":"Can a company account be exempt from the personal membership terms?","topic":"exceptions"}
+{"query":"Do you make exceptions for customers affected by a natural disaster?","topic":"exceptions"}
+{"query":"Who can get special treatment under the waiver policy?","topic":"exceptions"}
+{"query":"Is there a carveout for accounts opened through a partner program?","topic":"exceptions"}
+{"query":"May I receive reimbursement if I canceled after the renewal charge?","topic":"refund"}
+{"query":"Is there a penalty charge for leaving before the commitment is complete?","topic":"fees"}
+{"query":"Are renewal alerts excluded for customers who opted out of marketing emails?","topic":"renewal"}
+{"query":"Is there a waiver for people whose employer provides the service?","topic":"exceptions"}
+{"query": "Could I get the annual cost of the team package in dollars?", "topic": "price"}
+{"query": "If I pay upfront for a year what is the price?", "topic": "price"}
+{"query": "What is the total for a full year of Pro?", "topic": "price"}
+{"query": "How much is a seat every month after the trial?", "topic": "price"}
+{"query": "How much would twelve months of service set me back?", "topic": "price"}
+{"query": "What am I looking at per billing cycle?", "topic": "price"}
+{"query": "What is the monthly bill for the family tier?", "topic": "price"}
+{"query": "How many dollars will the plan run me each year?", "topic": "price"}
+{"query": "What rate kicks in once the introductory period ends?", "topic": "price"}
+{"query": "How much do you charge for a full year of access?", "topic": "price"}
+{"query": "Will I be signing up for a fixed stretch of time?", "topic": "term"}
+{"query": "Is there a minimum number of payments I am committed to?", "topic": "term"}
+{"query": "How long must I stay a paying subscriber?", "topic": "term"}
+{"query": "What is the shortest allowed period of service?", "topic": "term"}
+{"query": "Does joining tie me to a fixed period?", "topic": "term"}
+{"query": "Can I pay monthly without signing a long contract?", "topic": "term"}
+{"query": "Is this a rolling deal or a year of mandatory service?", "topic": "term"}
+{"query": "Am I bound to stay through the first twelve months?", "topic": "term"}
+{"query": "How long is the initial term before I can walk away?", "topic": "term"}
+{"query": "Do I have to keep the subscription for a whole year?", "topic": "term"}
+{"query": "How do I get out of my membership?", "topic": "cancel"}
+{"query": "I am done using this. Where do I shut it down?", "topic": "cancel"}
+{"query": "Which settings do I use to switch it off?", "topic": "cancel"}
+{"query": "Is there an exit button on the website?", "topic": "cancel"}
+{"query": "How do I stop this subscription for good?", "topic": "cancel"}
+{"query": "Can I bail early through the app?", "topic": "cancel"}
+{"query": "How soon does access end once I unsubscribe?", "topic": "cancel"}
+{"query": "What is the way to get out of the paid plan?", "topic": "cancel"}
+{"query": "How can I drop my membership online?", "topic": "cancel"}
+{"query": "Can I end billing from the account page?", "topic": "cancel"}
+{"query": "Can the transaction be reversed on my card?", "topic": "refund"}
+{"query": "Could the last charge be credited back to my bank?", "topic": "refund"}
+{"query": "Will I be repaid for the remaining time?", "topic": "refund"}
+{"query": "How can I recover the cash I already paid?", "topic": "refund"}
+{"query": "Can I receive a partial refund on an annual plan?", "topic": "refund"}
+{"query": "Do I get my payment back after ending service?", "topic": "refund"}
+{"query": "Will the unused balance be sent back to me?", "topic": "refund"}
+{"query": "Can I get a reimbursement after my trial converted?", "topic": "refund"}
+{"query": "Is there a cooling off period for getting my money back?", "topic": "refund"}
+{"query": "Do you return the unused portion when I close my account?", "topic": "refund"}
+{"query": "Does anything get added on top of the advertised rate?", "topic": "fees"}
+{"query": "How much is the early exit charge?", "topic": "fees"}
+{"query": "Are there charges tacked on at checkout?", "topic": "fees"}
+{"query": "What extra costs will show on the invoice?", "topic": "fees"}
+{"query": "Is there a late payment fine?", "topic": "fees"}
+{"query": "Will I be dinged for ending service early?", "topic": "fees"}
+{"query": "What is the price of the required activation fee?", "topic": "fees"}
+{"query": "Do they bill a setup charge on top?", "topic": "fees"}
+{"query": "How much extra am I charged for going over the usage limit?", "topic": "fees"}
+{"query": "Is there an extra cost if I cancel today?", "topic": "fees"}
+{"query": "Will this roll into a new period by itself?", "topic": "renewal"}
+{"query": "How far in advance do you remind me of the next cycle?", "topic": "renewal"}
+{"query": "Will my plan restart unless I opt out?", "topic": "renewal"}
+{"query": "How much notice comes before the next billing cycle?", "topic": "renewal"}
+{"query": "Does it automatically continue into a second year?", "topic": "renewal"}
+{"query": "When do you warn customers that the subscription is about to renew?", "topic": "renewal"}
+{"query": "What happens at the end of the prepaid period?", "topic": "renewal"}
+{"query": "Will my subscription keep running without action from me?", "topic": "renewal"}
+{"query": "Will you send an advance warning about the next term?", "topic": "renewal"}
+{"query": "Do you automatically extend service at expiry?", "topic": "renewal"}
+{"query": "Can the minimum term be waived on medical grounds?", "topic": "exceptions"}
+{"query": "Does this restriction still apply if I relocate?", "topic": "exceptions"}
+{"query": "Is there special treatment for charities?", "topic": "exceptions"}
+{"query": "Are students exempt from the cancellation charge?", "topic": "exceptions"}
+{"query": "Could the normal rule be set aside in an emergency?", "topic": "exceptions"}
+{"query": "Who qualifies for an exception to the contract?", "topic": "exceptions"}
+{"query": "Is the early exit fee waived for military personnel?", "topic": "exceptions"}
+{"query": "Are nonprofit customers treated differently from everyone else?", "topic": "exceptions"}
+{"query": "Can the usual rule be relaxed in special circumstances?", "topic": "exceptions"}
+{"query": "Who gets a break from the minimum period requirement?", "topic": "exceptions"}

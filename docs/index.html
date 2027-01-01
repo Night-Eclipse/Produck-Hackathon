@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare subscription commitments, verify an exact quotation and explore a recorded Produck MCP workflow.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>ProofSearch · Subscription review</title>
+<link rel="stylesheet" href="demo.css">
+<script src="demo.js" defer></script>
+</head>
+<body>
+<header><strong><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25 15a11 11 0 1 1-11-11M8 13l6 6L28 4M22 23l7 7"/></svg>ProofSearch</strong>
+<nav><a href="watch.html">Video</a><a href="#trace">MCP trace</a><a href="https://github.com/Night-Eclipse/Produck-Hackathon#run-with-docker">Full app ↗</a></nav></header>
+<main>
+<div class="intro">
+<h1>When does $15 cost more than $25?</h1>
+<p>ProofSearch finds passages that AI agents can cite. Try a synthetic offer and check the fine print.</p>
+</div>
+<div class="spread">
+<section class="schedule" aria-label="Subscription comparison">
+<label for="months">Project length <output id="duration" for="months">4 months</output></label>
+<input type="range" id="months" min="1" max="12" value="4">
+<div id="calendar" aria-hidden="true"></div>
+<div class="legend"><span>In use</span><span>Still scheduled</span></div>
+<dl>
+<div><dt>Acme Pro · $15 × 12 months</dt><dd>$180</dd></div>
+<div><dt id="rate">Flexible · $25 × 4 months</dt><dd id="cost">$100</dd></div>
+</dl>
+<h2 id="difference" aria-live="polite"></h2>
+<p id="explanation"></p>
+<small>The flexible plan is an illustrative alternative. Both totals exclude taxes and add-ons.</small>
+</section>
+<section class="paper" aria-label="Quotation verifier">
+<h2>Check the wording</h2>
+<p>Try changing “may” to “will” in the cancellation clause.</p>
+<div class="tabs"><button id="condition" aria-pressed="true">Cancellation</button><button id="price" aria-pressed="false">Price</button></div>
+<label for="quote" id="ref">Loading saved passage…</label>
+<textarea id="quote" rows="3" spellcheck="false" disabled></textarea>
+<div class="actions"><button id="verify" disabled>Verify quote</button><button id="reset" disabled>Restore original</button></div>
+<p role="status" id="result"></p>
+<details><summary>View source snapshot</summary><blockquote id="source"></blockquote><small id="digest"></small></details>
+<a href="commitment.json" download>Download evidence bundle ↓</a>
+</section>
+</div>
+<section id="trace">
+<h2>Inside a recorded Produck MCP run</h2>
+<p>Explore six earlier searches on real documentation. This page reads the saved receipt and makes zero provider calls.</p>
+<label for="run">Documentation and search provider</label>
+<select id="run"></select>
+<ol id="steps"></ol>
+<p id="summary" aria-live="polite"></p>
+<a href="live.json">View all six receipts</a>
+</section>
+<footer>For your own terms, feedback and live searches with a personal key, <a href="https://github.com/Night-Eclipse/Produck-Hackathon#run-with-docker">run ProofSearch locally</a>.</footer>
+</main>
+</body>
+</html>

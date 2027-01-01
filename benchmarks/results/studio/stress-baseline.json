@@ -1,0 +1,551 @@
+{
+  "benchmark": "proofsearch-studio-offline-stress-v1",
+  "deterministic_inputs": true,
+  "network_used": false,
+  "case_count": 240,
+  "integrity": {
+    "evidence": 510,
+    "exact_citations": 510,
+    "tamper_rejections": 510,
+    "valid_bundles": 240,
+    "invalid_bundle_rejections": 240
+  },
+  "retrieval": {
+    "cases": 240,
+    "evidence_records": 510,
+    "documents_represented": 360,
+    "positive_cases_with_evidence": 60,
+    "unicode_offset_checks": 510,
+    "limit_checks": 240,
+    "local_provider_calls": 0
+  },
+  "outcome": {
+    "cases": 240,
+    "expected_calculation_cases": 60,
+    "calculations_returned": 40,
+    "expected_suppression_cases": 180,
+    "suppressed_calculations": 180,
+    "outcome_matches": 213,
+    "price_checks": 60,
+    "price_matches": 33,
+    "outcome_mismatches": [
+      {
+        "case": 8,
+        "kind": "positive",
+        "limits": [
+          5,
+          5,
+          3000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$62",
+          "months": 10,
+          "minimum": "$620.00"
+        },
+        "evidence_count": 3
+      },
+      {
+        "case": 20,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          300
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$17",
+          "months": 22,
+          "minimum": "$374.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 32,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          1800
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$55",
+          "months": 11,
+          "minimum": "$605.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 44,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          12000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$10",
+          "months": 23,
+          "minimum": "$230.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 56,
+        "kind": "positive",
+        "limits": [
+          5,
+          5,
+          3000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$48",
+          "months": 12,
+          "minimum": "$576.00"
+        },
+        "evidence_count": 3
+      },
+      {
+        "case": 68,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          300
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$86",
+          "months": 24,
+          "minimum": "$2064.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 80,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          1800
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$41",
+          "months": 13,
+          "minimum": "$533.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 92,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          12000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$79",
+          "months": 2,
+          "minimum": "$158.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 104,
+        "kind": "positive",
+        "limits": [
+          5,
+          5,
+          3000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$34",
+          "months": 14,
+          "minimum": "$476.00"
+        },
+        "evidence_count": 3
+      },
+      {
+        "case": 112,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          1800
+        ],
+        "calculation": {
+          "monthly": "$87",
+          "months": 22,
+          "minimum": "$1,914.00"
+        },
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$87",
+          "months": 22,
+          "minimum": "$1914.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 116,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          300
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$72",
+          "months": 3,
+          "minimum": "$216.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 128,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          1800
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$27",
+          "months": 15,
+          "minimum": "$405.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 136,
+        "kind": "positive",
+        "limits": [
+          5,
+          5,
+          3000
+        ],
+        "calculation": {
+          "monthly": "$80",
+          "months": 23,
+          "minimum": "$1,840.00"
+        },
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$80",
+          "months": 23,
+          "minimum": "$1840.00"
+        },
+        "evidence_count": 3
+      },
+      {
+        "case": 140,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          12000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$65",
+          "months": 4,
+          "minimum": "$260.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 152,
+        "kind": "positive",
+        "limits": [
+          5,
+          5,
+          3000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$20",
+          "months": 16,
+          "minimum": "$320.00"
+        },
+        "evidence_count": 3
+      },
+      {
+        "case": 156,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          12000
+        ],
+        "calculation": {
+          "monthly": "$88",
+          "months": 20,
+          "minimum": "$1,760.00"
+        },
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$88",
+          "months": 20,
+          "minimum": "$1760.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 160,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          1800
+        ],
+        "calculation": {
+          "monthly": "$73",
+          "months": 24,
+          "minimum": "$1,752.00"
+        },
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$73",
+          "months": 24,
+          "minimum": "$1752.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 164,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          300
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$58",
+          "months": 5,
+          "minimum": "$290.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 176,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          1800
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$13",
+          "months": 17,
+          "minimum": "$221.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 180,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          300
+        ],
+        "calculation": {
+          "monthly": "$81",
+          "months": 21,
+          "minimum": "$1,701.00"
+        },
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$81",
+          "months": 21,
+          "minimum": "$1701.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 188,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          12000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$51",
+          "months": 6,
+          "minimum": "$306.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 200,
+        "kind": "positive",
+        "limits": [
+          5,
+          5,
+          3000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$89",
+          "months": 18,
+          "minimum": "$1602.00"
+        },
+        "evidence_count": 3
+      },
+      {
+        "case": 204,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          12000
+        ],
+        "calculation": {
+          "monthly": "$74",
+          "months": 22,
+          "minimum": "$1,628.00"
+        },
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$74",
+          "months": 22,
+          "minimum": "$1628.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 212,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          300
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$44",
+          "months": 7,
+          "minimum": "$308.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 224,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          1800
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$82",
+          "months": 19,
+          "minimum": "$1558.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 228,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          300
+        ],
+        "calculation": {
+          "monthly": "$67",
+          "months": 23,
+          "minimum": "$1,541.00"
+        },
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$67",
+          "months": 23,
+          "minimum": "$1541.00"
+        },
+        "evidence_count": 2
+      },
+      {
+        "case": 236,
+        "kind": "positive",
+        "limits": [
+          2,
+          2,
+          12000
+        ],
+        "calculation": null,
+        "expected_calculation": true,
+        "expected_price": {
+          "monthly": "$37",
+          "months": 8,
+          "minimum": "$296.00"
+        },
+        "evidence_count": 2
+      }
+    ]
+  },
+  "strata": {
+    "positive": {
+      "cases": 60,
+      "evidence_records": 135,
+      "calculations": 40
+    },
+    "missing": {
+      "cases": 60,
+      "evidence_records": 120,
+      "calculations": 0
+    },
+    "ambiguous": {
+      "cases": 60,
+      "evidence_records": 120,
+      "calculations": 0
+    },
+    "hostile": {
+      "cases": 60,
+      "evidence_records": 135,
+      "calculations": 0
+    }
+  },
+  "validation": {
+    "checks": 11,
+    "expected_accepts": 2,
+    "expected_rejects": 9,
+    "matches": 11,
+    "mismatches": []
+  },
+  "elapsed_seconds": 0.387
+}

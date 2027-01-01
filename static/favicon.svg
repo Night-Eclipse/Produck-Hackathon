@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="ProofSearch">
+  <rect x="0" y="0" width="32" height="32" rx="8" fill="#0B1324"/>
+  <path d="M9 11.5L19.5 7L24 9.2L13.5 13.7L9 11.5Z" fill="#0F766E" opacity="0.9"/>
+  <path d="M7.5 15.5L19.5 10.3L25 13L13 18.2L7.5 15.5Z" fill="#2DD4BF" opacity="0.92"/>
+  <path d="M7 19.8L19.5 14.3L25.5 17.2L13 22.7L7 19.8Z" fill="#99F6E4"/>
+  <path d="M13 22.7L25.5 17.2V19.6L13 25.1L7 22.2V19.8L13 22.7Z" fill="#14B8A6"/>
+  <path d="M13 17.7L19.2 15" stroke="#0B1324" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+</svg>

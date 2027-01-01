@@ -1,0 +1,21 @@
+{
+  "scope": "70 separately authored synthetic subscription questions. No correction memory. No live calls.",
+  "count": 70,
+  "exact_query_overlap": 0,
+  "topic": 59,
+  "action": 56,
+  "joint": 55,
+  "joint_by_topic": {
+    "price": 8,
+    "term": 7,
+    "cancel": 9,
+    "refund": 9,
+    "fees": 9,
+    "renewal": 7,
+    "exceptions": 6
+  },
+  "inspections": 29,
+  "exact": 29,
+  "inappropriate_inspections": 0,
+  "abstentions": 10
+}

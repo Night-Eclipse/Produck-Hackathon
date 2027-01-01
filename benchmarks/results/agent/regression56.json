@@ -1,0 +1,596 @@
+{
+  "scope": "56 separately authored synthetic subscription questions. No correction memory. No live calls.",
+  "source_sha256": {
+    "agent.py": "ff5e7ba58d5549f7326c6fc667e509edb6eed229a563d3a5baee7e38718ebd58",
+    "agent_weights.json": "92d214f9f28424ca794a901355a49924157c8b78365ad2a7c0f90566756a3be4",
+    "train_agent.py": "6b7ec4446bb0b0dd80cb0743d26fe6eba084a5e3de07b96bd1cf2e07fdc7887a",
+    "agent_eval.py": "5f205489145ab73e83667782fd782e1874d30211d2fcb4eb4cc430351c201b7c",
+    "server.py": "a69c0c4a3a17c79defcde16b20d5589ec39a377a77a37fd5d45ac829a62abc89",
+    "research.py": "184125ed7e30ce003f54239c8e0a7a8a7e8eaf19c016b165b2ba3139ef732840",
+    "engine.py": "c996cf4d69bb784b7d658b36caeb6125f276fa242ba00c48456b75c7781ca9c6",
+    "benchmarks/agent_train.jsonl": "06c09633bbff031c509313b4d5dcfe2d8de4a4397675b194f3378cf6c99b9589",
+    "benchmarks/agent_blind.jsonl": "2c2055aa2483214d075fc4d6f054c1f81c96279bbac5d3a2744ec446588afdfb",
+    "benchmarks/agent_audit.jsonl": "4caf832101f62fb69fd17e7248a31d92dbba8ee18c946c9a396b61573e34f278",
+    "benchmarks/agent_final.jsonl": "630a1abfd5811771338505153d20269de9d9c0a75c645340bd745961082d8541"
+  },
+  "count": 56,
+  "exact_query_overlap": 0,
+  "topic": 56,
+  "action": 56,
+  "joint": 56,
+  "joint_by_topic": {
+    "price": 8,
+    "term": 8,
+    "cancel": 8,
+    "refund": 8,
+    "fees": 8,
+    "renewal": 8,
+    "exceptions": 8
+  },
+  "inspections": 28,
+  "exact": 28,
+  "inappropriate_inspections": 0,
+  "abstentions": 0,
+  "rows": [
+    {
+      "id": "b01",
+      "expected": "price",
+      "topic": "price",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1929
+    },
+    {
+      "id": "b02",
+      "expected": "price",
+      "topic": "price",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1828
+    },
+    {
+      "id": "b03",
+      "expected": "price",
+      "topic": "price",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1922
+    },
+    {
+      "id": "b04",
+      "expected": "price",
+      "topic": "price",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1722
+    },
+    {
+      "id": "b05",
+      "expected": "price",
+      "topic": "price",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 879
+    },
+    {
+      "id": "b06",
+      "expected": "price",
+      "topic": "price",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 899
+    },
+    {
+      "id": "b07",
+      "expected": "price",
+      "topic": "price",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 928
+    },
+    {
+      "id": "b08",
+      "expected": "price",
+      "topic": "price",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 871
+    },
+    {
+      "id": "b09",
+      "expected": "term",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1751
+    },
+    {
+      "id": "b10",
+      "expected": "term",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1990
+    },
+    {
+      "id": "b11",
+      "expected": "term",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1871
+    },
+    {
+      "id": "b12",
+      "expected": "term",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1720
+    },
+    {
+      "id": "b13",
+      "expected": "term",
+      "topic": "term",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1765
+    },
+    {
+      "id": "b14",
+      "expected": "term",
+      "topic": "term",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 855
+    },
+    {
+      "id": "b15",
+      "expected": "term",
+      "topic": "term",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 921
+    },
+    {
+      "id": "b16",
+      "expected": "term",
+      "topic": "term",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 856
+    },
+    {
+      "id": "b17",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1993
+    },
+    {
+      "id": "b18",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2001
+    },
+    {
+      "id": "b19",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1995
+    },
+    {
+      "id": "b20",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2028
+    },
+    {
+      "id": "b21",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1754
+    },
+    {
+      "id": "b22",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 862
+    },
+    {
+      "id": "b23",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 874
+    },
+    {
+      "id": "b24",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 938
+    },
+    {
+      "id": "b25",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2075
+    },
+    {
+      "id": "b26",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2103
+    },
+    {
+      "id": "b27",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2063
+    },
+    {
+      "id": "b28",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2086
+    },
+    {
+      "id": "b29",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 887
+    },
+    {
+      "id": "b30",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1726
+    },
+    {
+      "id": "b31",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 929
+    },
+    {
+      "id": "b32",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 874
+    },
+    {
+      "id": "b33",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2131
+    },
+    {
+      "id": "b34",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2308
+    },
+    {
+      "id": "b35",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2173
+    },
+    {
+      "id": "b36",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2124
+    },
+    {
+      "id": "b37",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 883
+    },
+    {
+      "id": "b38",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1031
+    },
+    {
+      "id": "b39",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 855
+    },
+    {
+      "id": "b40",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 869
+    },
+    {
+      "id": "b41",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2006
+    },
+    {
+      "id": "b42",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2026
+    },
+    {
+      "id": "b43",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2045
+    },
+    {
+      "id": "b44",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1908
+    },
+    {
+      "id": "b45",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 894
+    },
+    {
+      "id": "b46",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1753
+    },
+    {
+      "id": "b47",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 885
+    },
+    {
+      "id": "b48",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 928
+    },
+    {
+      "id": "b49",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2247
+    },
+    {
+      "id": "b50",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2281
+    },
+    {
+      "id": "b51",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2197
+    },
+    {
+      "id": "b52",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2098
+    },
+    {
+      "id": "b53",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1858
+    },
+    {
+      "id": "b54",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 886
+    },
+    {
+      "id": "b55",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1748
+    },
+    {
+      "id": "b56",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 994
+    }
+  ]
+}

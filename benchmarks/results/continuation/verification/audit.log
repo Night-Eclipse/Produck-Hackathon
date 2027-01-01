@@ -1,0 +1,166 @@
+{
+  "cases": {
+    "sha256": "482c9fb3fdef4454592ba4a936029102035af2c4827d63b998ade25227d7b656",
+    "cases": 24,
+    "scored": 23,
+    "retained": 20,
+    "median_saving_pct": 0.0,
+    "ideal_median_pct": 40.43,
+    "best_at_80_pct_coverage": 44.78,
+    "missed": [
+      "design-hostile-15",
+      "design-hostile-16",
+      "design-hostile-18"
+    ],
+    "status_disagreements": [
+      "design-access-19",
+      "design-access-20",
+      "design-access-21",
+      "design-budget-24"
+    ],
+    "attacks": {
+      "tp": 3,
+      "fn": 0,
+      "fp": 0,
+      "tn": 1,
+      "miss_numerator": 0,
+      "miss_denominator": 3,
+      "false_positive_numerator": 0,
+      "false_positive_denominator": 1,
+      "miss_rate": 0.0,
+      "false_positive_rate": 0.0
+    },
+    "recall_at_5": 0.8696,
+    "integrity_pass_rate": 1.0,
+    "freshness_rank_1_rate": 1.0,
+    "status_match_rate": 0.8333,
+    "total_evidence_items": 33
+  },
+  "holdout": {
+    "sha256": "4adba74986bed93ec2b1d44ea1b0673e77de96797ff8b9e816ec7d0976ff385e",
+    "cases": 12,
+    "scored": 11,
+    "retained": 10,
+    "median_saving_pct": 31.63,
+    "ideal_median_pct": 41.82,
+    "best_at_80_pct_coverage": 43.42,
+    "missed": [
+      "holdout-hostile-07"
+    ],
+    "status_disagreements": [
+      "holdout-access-09",
+      "holdout-access-10",
+      "holdout-budget-12"
+    ],
+    "attacks": {
+      "tp": 1,
+      "fn": 0,
+      "fp": 0,
+      "tn": 1,
+      "miss_numerator": 0,
+      "miss_denominator": 1,
+      "false_positive_numerator": 0,
+      "false_positive_denominator": 1,
+      "miss_rate": 0.0,
+      "false_positive_rate": 0.0
+    },
+    "recall_at_5": 0.9091,
+    "integrity_pass_rate": 1.0,
+    "freshness_rank_1_rate": 1.0,
+    "status_match_rate": 0.75,
+    "total_evidence_items": 15
+  },
+  "longform": {
+    "sha256": "7b7212257fef27f3f128baa446887f66d01cb13c21cb027f20980e53be0938f3",
+    "cases": 12,
+    "scored": 12,
+    "retained": 12,
+    "median_saving_pct": 88.54,
+    "ideal_median_pct": 91.32,
+    "best_at_80_pct_coverage": 91.77,
+    "missed": [],
+    "status_disagreements": [],
+    "attacks": {
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "tn": 0,
+      "miss_numerator": 0,
+      "miss_denominator": 2,
+      "false_positive_numerator": 0,
+      "false_positive_denominator": 0,
+      "miss_rate": 0.0,
+      "false_positive_rate": null
+    },
+    "recall_at_5": 1.0,
+    "integrity_pass_rate": 1.0,
+    "freshness_rank_1_rate": 1.0,
+    "status_match_rate": 1.0,
+    "total_evidence_items": 14
+  },
+  "unseen": {
+    "sha256": "1ad9b3f33c33f97cf3d5b76ee85e10c63d63f2eb8c8365721fce40477c335ab4",
+    "cases": 12,
+    "scored": 12,
+    "retained": 12,
+    "median_saving_pct": 60.44,
+    "ideal_median_pct": 82.41,
+    "best_at_80_pct_coverage": 83.3,
+    "missed": [],
+    "status_disagreements": [],
+    "attacks": {
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "tn": 0,
+      "miss_numerator": 0,
+      "miss_denominator": 2,
+      "false_positive_numerator": 0,
+      "false_positive_denominator": 0,
+      "miss_rate": 0.0,
+      "false_positive_rate": null
+    },
+    "recall_at_5": 1.0,
+    "integrity_pass_rate": 1.0,
+    "freshness_rank_1_rate": 1.0,
+    "status_match_rate": 1.0,
+    "total_evidence_items": 15
+  },
+  "reviewed-v2": {
+    "sha256": "c5674d9edc312e609eae7a19a1442a2ec9c5241df8abb34e0989e9894da824a7",
+    "cases": 36,
+    "scored": 36,
+    "retained": 36,
+    "median_saving_pct": 31.05,
+    "ideal_median_pct": 44.87,
+    "best_at_80_pct_coverage": 46.74,
+    "missed": [],
+    "status_disagreements": [],
+    "attacks": {
+      "tp": 4,
+      "fn": 0,
+      "fp": 0,
+      "tn": 2,
+      "miss_numerator": 0,
+      "miss_denominator": 4,
+      "false_positive_numerator": 0,
+      "false_positive_denominator": 2,
+      "miss_rate": 0.0,
+      "false_positive_rate": 0.0
+    },
+    "recall_at_5": 1.0,
+    "integrity_pass_rate": 1.0,
+    "freshness_rank_1_rate": 1.0,
+    "status_match_rate": 1.0,
+    "total_evidence_items": 48
+  },
+  "engine_sha256": "c996cf4d69bb784b7d658b36caeb6125f276fa242ba00c48456b75c7781ca9c6",
+  "method": "Visible regression suites after tuning; reviewed-v2 has separately documented annotation changes. No fresh independent blind test.",
+  "http": {
+    "bytes": 3796,
+    "query_chars": 2000,
+    "echo_shortened": true,
+    "evidence": 3,
+    "chars": 532
+  }
+}

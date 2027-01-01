@@ -1,0 +1,56 @@
+{"id":"b01","query":"What would I pay each month for the plan?","documents":["The subscription costs $18 per month, billed monthly."],"topic":"price","action":"inspect"}
+{"id":"b02","query":"Can you tell me the yearly rate?","documents":["Annual billing is $144 for twelve months of access."],"topic":"price","action":"inspect"}
+{"id":"b03","query":"How much does this run me on a monthly basis?","documents":["Members are charged $27 each month while enrolled."],"topic":"price","action":"inspect"}
+{"id":"b04","query":"What's the cost if I pay for a full year upfront?","documents":["A one-year subscription is priced at $210, payable at signup."],"topic":"price","action":"inspect"}
+{"id":"b05","query":"Is there anything about what the membership costs?","documents":["The service includes a searchable library of cooking videos and downloadable meal plans."],"topic":"price","action":"request"}
+{"id":"b06","query":"What kind of damage does this subscription do to my wallet each month?","documents":["Subscribers can save favorite lessons and keep a personal watchlist."],"topic":"price","action":"request"}
+{"id":"b07","query":"Do they say what the annual spend comes to?","documents":["The offer includes access on up to three household devices."],"topic":"price","action":"request"}
+{"id":"b08","query":"How much am I on the hook for over a year?","documents":["Customers may use the mobile app or the website with the same account."],"topic":"price","action":"request"}
+{"id":"b09","query":"How long am I locked into this agreement?","documents":["The initial subscription term is twelve months and cannot be ended early."],"topic":"term","action":"inspect"}
+{"id":"b10","query":"Is there a minimum time I have to stay?","documents":["A minimum commitment of six months applies to every new subscriber."],"topic":"term","action":"inspect"}
+{"id":"b11","query":"What is the length of the binding period?","documents":["The contract binds the customer for an initial period of 24 months."],"topic":"term","action":"inspect"}
+{"id":"b12","query":"Do I have to commit for a whole year?","documents":["Subscribers must remain enrolled for at least one full year."],"topic":"term","action":"inspect"}
+{"id":"b13","query":"Is this a set-length deal or can I decide the commitment later?","documents":["The subscription includes access to live workshops and their recordings."],"topic":"term","action":"request"}
+{"id":"b14","query":"How long do they make you stick around?","documents":["A family account can have up to five profiles under one login."],"topic":"term","action":"request"}
+{"id":"b15","query":"What's the minimum stretch I need to sign up for?","documents":["The plan offers a weekly newsletter and a library of archived issues."],"topic":"term","action":"request"}
+{"id":"b16","query":"Am I signing on for a fixed period here?","documents":["You can stream the service on a television, tablet, or phone."],"topic":"term","action":"request"}
+{"id":"b17","query":"How do I get out of the subscription?","documents":["To cancel, sign in, open Account Settings, and select End Membership."],"topic":"cancel","action":"inspect"}
+{"id":"b18","query":"Can I leave whenever I want?","documents":["You may cancel at any time from the billing page; access continues until the paid period ends."],"topic":"cancel","action":"inspect"}
+{"id":"b19","query":"What's the way to stop this plan?","documents":["Cancellation requests must be submitted by email to support@example.com."],"topic":"cancel","action":"inspect"}
+{"id":"b20","query":"Is there a way to quit without calling someone?","documents":["Subscribers can end the plan in the app by choosing Profile, then Manage Plan, then Cancel."],"topic":"cancel","action":"inspect"}
+{"id":"b21","query":"If I decide I'm done, where do I go to stop it?","documents":["The subscription provides unlimited access to the complete course catalog."],"topic":"cancel","action":"request"}
+{"id":"b22","query":"How can I bail on this thing?","documents":["Members receive new practice exercises every Friday."],"topic":"cancel","action":"request"}
+{"id":"b23","query":"Can this be switched off online, or what?","documents":["The account dashboard shows recent activity and saved items."],"topic":"cancel","action":"request"}
+{"id":"b24","query":"What's the exit route if I don't want it anymore?","documents":["Your plan works across supported web browsers and mobile devices."],"topic":"cancel","action":"request"}
+{"id":"b25","query":"If I change my mind, can I get my money back?","documents":["A refund is available within 14 days of the initial purchase if no more than two lessons have been viewed."],"topic":"refund","action":"inspect"}
+{"id":"b26","query":"Do they reimburse unused time after I cancel?","documents":["We do not refund any unused portion of a subscription after cancellation."],"topic":"refund","action":"inspect"}
+{"id":"b27","query":"What's their policy for returning the subscription payment?","documents":["Refund requests made within 30 days of purchase will be credited to the original payment method."],"topic":"refund","action":"inspect"}
+{"id":"b28","query":"Could I get a prorated reimbursement?","documents":["If you cancel mid-cycle, we issue a prorated refund for the remaining days."],"topic":"refund","action":"inspect"}
+{"id":"b29","query":"Is there a way to get my payment returned if this isn't for me?","documents":["The membership unlocks a collection of guided language lessons."],"topic":"refund","action":"request"}
+{"id":"b30","query":"Would unused months be paid back to me?","documents":["Your subscription includes access to monthly live Q&A sessions."],"topic":"refund","action":"request"}
+{"id":"b31","query":"What happens to the money if I ask for a reimbursement?","documents":["The service lets you download worksheets for offline use."],"topic":"refund","action":"request"}
+{"id":"b32","query":"Can I have the charge reversed if I don't keep it?","documents":["Subscribers can follow instructors and save lessons to revisit."],"topic":"refund","action":"request"}
+{"id":"b33","query":"Are there any extra charges on top of the plan?","documents":["A $12 setup fee is charged once when the account is opened."],"topic":"fees","action":"inspect"}
+{"id":"b34","query":"Do they hit you with a penalty for leaving early?","documents":["Ending the agreement before the commitment expires triggers a $45 early termination fee."],"topic":"fees","action":"inspect"}
+{"id":"b35","query":"Is there a late payment charge?","documents":["Payments received more than five days after the due date incur a $10 late fee."],"topic":"fees","action":"inspect"}
+{"id":"b36","query":"Anything else gets tacked onto the bill?","documents":["A $3 processing surcharge applies to every monthly payment."],"topic":"fees","action":"inspect"}
+{"id":"b37","query":"Are there hidden add-ons or other charges I should know about?","documents":["The plan includes a curated set of expert interviews and transcripts."],"topic":"fees","action":"request"}
+{"id":"b38","query":"Do they charge a fee if I cancel before the end?","documents":["Members can use the service on a desktop or mobile browser."],"topic":"fees","action":"request"}
+{"id":"b39","query":"Will I get dinged for paying late?","documents":["The account comes with personalized recommendations and saved searches."],"topic":"fees","action":"request"}
+{"id":"b40","query":"Any extra cost beyond the advertised plan price?","documents":["Subscribers receive access to the full archive of recorded events."],"topic":"fees","action":"request"}
+{"id":"b41","query":"Does this keep going automatically when the term ends?","documents":["At the end of the initial term, the subscription automatically renews for successive one-year terms."],"topic":"renewal","action":"inspect"}
+{"id":"b42","query":"Will they tell me before they renew it?","documents":["We send a renewal notice by email at least 30 days before the next annual term begins."],"topic":"renewal","action":"inspect"}
+{"id":"b43","query":"Does it roll over unless I do something?","documents":["Your plan renews automatically each month unless you turn off renewal before the billing date."],"topic":"renewal","action":"inspect"}
+{"id":"b44","query":"How much warning do I get about another billing period?","documents":["A reminder email is sent seven days before each subscription renewal."],"topic":"renewal","action":"inspect"}
+{"id":"b45","query":"What happens when the current subscription period runs out?","documents":["The membership provides access to a large collection of design templates."],"topic":"renewal","action":"request"}
+{"id":"b46","query":"Do they warn you before another term starts?","documents":["You can create and store up to 100 projects in your account."],"topic":"renewal","action":"request"}
+{"id":"b47","query":"Is this set to roll into another cycle on its own?","documents":["The offer includes weekly updates to the reference library."],"topic":"renewal","action":"request"}
+{"id":"b48","query":"Will I get some heads-up before it renews?","documents":["The service includes a searchable catalog with new entries added regularly."],"topic":"renewal","action":"request"}
+{"id":"b49","query":"Can they waive the early exit fee for medical reasons?","documents":["We waive the early termination fee when a subscriber provides documentation of a qualifying medical condition."],"topic":"exceptions","action":"inspect"}
+{"id":"b50","query":"Is there any special carveout for students?","documents":["Students with a valid school ID are exempt from the standard $20 enrollment fee."],"topic":"exceptions","action":"inspect"}
+{"id":"b51","query":"Would the minimum term not apply if I move overseas?","documents":["The minimum commitment is waived if the customer relocates outside the United States and submits proof of the move."],"topic":"exceptions","action":"inspect"}
+{"id":"b52","query":"Are nonprofits treated differently for this charge?","documents":["Registered nonprofit organizations are exempt from the annual account fee."],"topic":"exceptions","action":"inspect"}
+{"id":"b53","query":"Could an exception apply if I have a serious reason to leave?","documents":["The subscription includes access to a collection of professional development courses."],"topic":"exceptions","action":"request"}
+{"id":"b54","query":"Do students get any special break from the usual rules?","documents":["Members can bookmark resources and organize them into folders."],"topic":"exceptions","action":"request"}
+{"id":"b55","query":"Is there a waiver for people moving abroad?","documents":["The plan includes a monthly digest of newly published materials."],"topic":"exceptions","action":"request"}
+{"id":"b56","query":"Are charities exempt from any of the standard terms?","documents":["The service provides unlimited searches across its document library."],"topic":"exceptions","action":"request"}

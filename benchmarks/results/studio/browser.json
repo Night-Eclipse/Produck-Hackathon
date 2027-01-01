@@ -1,0 +1,42 @@
+{
+  "live": false,
+  "issues": [
+    {
+      "label": "Minimum term",
+      "cited": false
+    },
+    {
+      "label": "Cancellation",
+      "cited": true
+    },
+    {
+      "label": "Refund",
+      "cited": true
+    }
+  ],
+  "checks": [
+    "setup from home",
+    "rejected key",
+    "test leaves no session",
+    "connect clears password",
+    "independent tab",
+    "demo shows evidence and four MCP steps",
+    "downloaded trace",
+    "follow-up draft with no automatic execution",
+    "no credential in trace, DOM, URL or web storage",
+    "session allowance exhausted",
+    "revoked on disconnect",
+    "reduced motion",
+    "workspace and dialog at 320px",
+    "workspace and dialog at 360px",
+    "workspace and dialog at 390px",
+    "workspace and dialog at 430px",
+    "workspace and dialog at 600px",
+    "workspace and dialog at 768px",
+    "workspace and dialog at 912px",
+    "workspace and dialog at 1024px",
+    "workspace and dialog at 1280px"
+  ],
+  "trace": [],
+  "passed": true
+}

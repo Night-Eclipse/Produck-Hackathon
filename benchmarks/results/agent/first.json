@@ -1,0 +1,594 @@
+{
+  "scope": "56 separately authored synthetic subscription questions. No correction memory. No live calls.",
+  "source_sha256": {
+    "agent.py": "a20d50a7ec681286cce786e0a96e5b4f5489eaef16c03ca0150f9e54df9e20cf",
+    "agent_weights.json": "cbcc750feab42e957e4cda76ad8bf129d96453ccc9893b527f896449d07371d2",
+    "train_agent.py": "6b7ec4446bb0b0dd80cb0743d26fe6eba084a5e3de07b96bd1cf2e07fdc7887a",
+    "agent_eval.py": "d19a0dc037d4ac5f8de4afc0c8068768d2b052e03b460734151b863021386ce3",
+    "server.py": "a69c0c4a3a17c79defcde16b20d5589ec39a377a77a37fd5d45ac829a62abc89",
+    "research.py": "184125ed7e30ce003f54239c8e0a7a8a7e8eaf19c016b165b2ba3139ef732840",
+    "engine.py": "feb6c0cc1409202fcf152ab29fb031a6aaf9981b25eb6023dceb3157e084f8d5",
+    "benchmarks/agent_train.jsonl": "75bd228ec02cfd7bfa24694dbcbdcde41816ac7fbe2e8e3255ca4231dc66d388",
+    "benchmarks/agent_blind.jsonl": "2c2055aa2483214d075fc4d6f054c1f81c96279bbac5d3a2744ec446588afdfb"
+  },
+  "count": 56,
+  "exact_query_overlap": 0,
+  "topic": 40,
+  "action": 40,
+  "joint": 37,
+  "joint_by_topic": {
+    "price": 6,
+    "term": 5,
+    "cancel": 2,
+    "refund": 7,
+    "fees": 6,
+    "renewal": 6,
+    "exceptions": 5
+  },
+  "inspections": 20,
+  "exact": 20,
+  "inappropriate_inspections": 0,
+  "abstentions": 10,
+  "rows": [
+    {
+      "id": "b01",
+      "expected": "price",
+      "topic": "price",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1931
+    },
+    {
+      "id": "b02",
+      "expected": "price",
+      "topic": "price",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1828
+    },
+    {
+      "id": "b03",
+      "expected": "price",
+      "topic": "price",
+      "goal": "inspect",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 931
+    },
+    {
+      "id": "b04",
+      "expected": "price",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1714
+    },
+    {
+      "id": "b05",
+      "expected": "price",
+      "topic": "price",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 879
+    },
+    {
+      "id": "b06",
+      "expected": "price",
+      "topic": "price",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 899
+    },
+    {
+      "id": "b07",
+      "expected": "price",
+      "topic": "price",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 928
+    },
+    {
+      "id": "b08",
+      "expected": "price",
+      "topic": "price",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 871
+    },
+    {
+      "id": "b09",
+      "expected": "term",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1744
+    },
+    {
+      "id": "b10",
+      "expected": "term",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1990
+    },
+    {
+      "id": "b11",
+      "expected": "term",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1864
+    },
+    {
+      "id": "b12",
+      "expected": "term",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 1720
+    },
+    {
+      "id": "b13",
+      "expected": "term",
+      "topic": "term",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1765
+    },
+    {
+      "id": "b14",
+      "expected": "term",
+      "topic": "term",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 855
+    },
+    {
+      "id": "b15",
+      "expected": "term",
+      "topic": "term",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 921
+    },
+    {
+      "id": "b16",
+      "expected": "term",
+      "topic": null,
+      "goal": "request",
+      "action": "clarify",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 794
+    },
+    {
+      "id": "b17",
+      "expected": "cancel",
+      "topic": "renewal",
+      "goal": "inspect",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 2003
+    },
+    {
+      "id": "b18",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2001
+    },
+    {
+      "id": "b19",
+      "expected": "cancel",
+      "topic": null,
+      "goal": "inspect",
+      "action": "clarify",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1924
+    },
+    {
+      "id": "b20",
+      "expected": "cancel",
+      "topic": "cancel",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2028
+    },
+    {
+      "id": "b21",
+      "expected": "cancel",
+      "topic": null,
+      "goal": "request",
+      "action": "clarify",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1675
+    },
+    {
+      "id": "b22",
+      "expected": "cancel",
+      "topic": null,
+      "goal": "request",
+      "action": "clarify",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 783
+    },
+    {
+      "id": "b23",
+      "expected": "cancel",
+      "topic": null,
+      "goal": "request",
+      "action": "clarify",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 795
+    },
+    {
+      "id": "b24",
+      "expected": "cancel",
+      "topic": null,
+      "goal": "request",
+      "action": "clarify",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 859
+    },
+    {
+      "id": "b25",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2075
+    },
+    {
+      "id": "b26",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2103
+    },
+    {
+      "id": "b27",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2063
+    },
+    {
+      "id": "b28",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2086
+    },
+    {
+      "id": "b29",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 887
+    },
+    {
+      "id": "b30",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1726
+    },
+    {
+      "id": "b31",
+      "expected": "refund",
+      "topic": "refund",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 929
+    },
+    {
+      "id": "b32",
+      "expected": "refund",
+      "topic": "fees",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 871
+    },
+    {
+      "id": "b33",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2131
+    },
+    {
+      "id": "b34",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2308
+    },
+    {
+      "id": "b35",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2173
+    },
+    {
+      "id": "b36",
+      "expected": "fees",
+      "topic": null,
+      "goal": "inspect",
+      "action": "clarify",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 2055
+    },
+    {
+      "id": "b37",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 883
+    },
+    {
+      "id": "b38",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1031
+    },
+    {
+      "id": "b39",
+      "expected": "fees",
+      "topic": null,
+      "goal": "request",
+      "action": "clarify",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 788
+    },
+    {
+      "id": "b40",
+      "expected": "fees",
+      "topic": "fees",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 869
+    },
+    {
+      "id": "b41",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2006
+    },
+    {
+      "id": "b42",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2026
+    },
+    {
+      "id": "b43",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2045
+    },
+    {
+      "id": "b44",
+      "expected": "renewal",
+      "topic": "price",
+      "goal": "inspect",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1911
+    },
+    {
+      "id": "b45",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 894
+    },
+    {
+      "id": "b46",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1753
+    },
+    {
+      "id": "b47",
+      "expected": "renewal",
+      "topic": null,
+      "goal": "request",
+      "action": "clarify",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 804
+    },
+    {
+      "id": "b48",
+      "expected": "renewal",
+      "topic": "renewal",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 928
+    },
+    {
+      "id": "b49",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2247
+    },
+    {
+      "id": "b50",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2281
+    },
+    {
+      "id": "b51",
+      "expected": "exceptions",
+      "topic": "term",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2191
+    },
+    {
+      "id": "b52",
+      "expected": "exceptions",
+      "topic": "fees",
+      "goal": "inspect",
+      "action": "inspect",
+      "exact": true,
+      "calls": 0,
+      "wire_bytes": 2092
+    },
+    {
+      "id": "b53",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1858
+    },
+    {
+      "id": "b54",
+      "expected": "exceptions",
+      "topic": null,
+      "goal": "request",
+      "action": "clarify",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 809
+    },
+    {
+      "id": "b55",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 1748
+    },
+    {
+      "id": "b56",
+      "expected": "exceptions",
+      "topic": "exceptions",
+      "goal": "request",
+      "action": "request",
+      "exact": null,
+      "calls": 0,
+      "wire_bytes": 994
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "scope": "12 synthetic policy questions authored by a separate agent. Offline engine and review only.",
+  "input_sha256": "7ff94032f1b65272bf966f33f1410acc3a76ea0cf9376b56e3117bd999c19a0a",
+  "source_sha256": {
+    "engine.py": "fc5d612bc1052e44e2ddac604f3b1883929ebabb7b86d4a5dbf886f36e328c52",
+    "research.py": "5b235de5d026914a861d212307dd5257f2624cdffcbce50d8be180769e675026",
+    "server.py": "d3474134523dd3c17e560db0ec11dad8685ff7c2d44b22cce53590a28bab850b",
+    "providers.py": "def44edb35f400272a96530614896b8c119a521ae9d7d27eae0e320c7acd6b09",
+    "mcp_stdio.py": "334c45d782eb9547676936b5047ee78f6d88747ddf4b4d04b9f6542d6e8de417"
+  },
+  "cases": 12,
+  "states": 8,
+  "calculations": 10,
+  "incorrect_totals": 0,
+  "required": 40,
+  "missed": 1,
+  "exact": 29,
+  "findings": 29,
+  "rows": [
+    {
+      "id": "fresh-01",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 2093
+    },
+    {
+      "id": "fresh-02",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": "$333.00",
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2354
+    },
+    {
+      "id": "fresh-03",
+      "expected": "review_required",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 4,
+      "missed": [
+        "requires signup by June 30"
+      ],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 3042
+    },
+    {
+      "id": "fresh-04",
+      "expected": "insufficient",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 0,
+      "exact": 0,
+      "wire_bytes": 1560
+    },
+    {
+      "id": "fresh-05",
+      "expected": "conflict",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 4,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2999
+    },
+    {
+      "id": "fresh-06",
+      "expected": "review_required",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 1961
+    },
+    {
+      "id": "fresh-07",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 4,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2566
+    },
+    {
+      "id": "fresh-08",
+      "expected": "insufficient",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 2019
+    },
+    {
+      "id": "fresh-09",
+      "expected": "review_required",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 4,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2144
+    },
+    {
+      "id": "fresh-10",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 2,
+      "exact": 2,
+      "wire_bytes": 2050
+    },
+    {
+      "id": "fresh-11",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2416
+    },
+    {
+      "id": "fresh-12",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": "$208.00",
+      "minimum": null,
+      "required": 3,
+      "missed": [],
+      "findings": 3,
+      "exact": 3,
+      "wire_bytes": 2491
+    }
+  ]
+}

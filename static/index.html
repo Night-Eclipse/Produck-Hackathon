@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>ProofSearch · Evidence studio</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to workspace</a>
+
+  <div class="app-shell" id="app-shell">
+    <!-- Mobile Sidebar Backdrop -->
+    <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+
+    <!-- Dark Ink Navy Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="ProofSearch navigation">
+      <div class="sidebar-brand">
+        <a class="brand-lockup" href="#top" id="brand-home" aria-label="ProofSearch home">
+          <svg class="brand-logo" viewBox="0 0 36 36" width="32" height="32" fill="none" aria-hidden="true">
+            <rect x="0" y="0" width="36" height="36" rx="9" fill="#15233D" stroke="#24385D" stroke-width="1"/>
+            <path d="M9.5 12.6L21.6 7.5L26.8 10L14.7 15.1L9.5 12.6Z" fill="#0F766E"/>
+            <path d="M8 17.3L21.6 11.5L27.8 14.5L14.2 20.3L8 17.3Z" fill="#2DD4BF"/>
+            <path d="M7.5 22.1L21.6 16.1L28.5 19.4L14.4 25.4L7.5 22.1Z" fill="#CCFBF1"/>
+            <path d="M14.4 25.4L28.5 19.4V22L14.4 28L7.5 24.7V22.1L14.4 25.4Z" fill="#14B8A6"/>
+            <path d="M13.6 19.8L20.8 16.7" stroke="#0B1324" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">ProofSearch</span>
+            <span class="brand-sub">Evidence studio</span>
+          </span>
+        </a>
+        <button class="sidebar-close icon-btn-dark" type="button" id="sidebar-close" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Sample fixture searches">
+        <div class="nav-section">
+          <div class="nav-heading research-heading">Review a decision</div>
+          <ul class="sample-list">
+            <li><button type="button" class="sample-btn" data-scenario="commitment" data-query="Can I cancel Acme Pro after four months at the advertised $15 monthly price?">
+              <span class="case-number">01</span>
+              <span class="sample-copy"><span class="sample-title">Hidden commitment</span>
+              <span class="sample-meta">Monthly price, annual term</span></span>
+            </button></li>
+            <li><button type="button" class="sample-btn" data-scenario="dispute" data-query="Which Acme Pro monthly price applies, current or introductory?">
+              <span class="case-number">02</span>
+              <span class="sample-copy"><span class="sample-title">Competing prices</span>
+              <span class="sample-meta">Current vs introductory offer</span></span>
+            </button></li>
+            <li><button type="button" class="sample-btn" data-scenario="missing_terms" data-query="What is the Acme early cancellation fee and minimum term?">
+              <span class="case-number">03</span>
+              <span class="sample-copy"><span class="sample-title">Missing terms</span>
+              <span class="sample-meta">Simulate extraction failure</span></span>
+            </button></li>
+          </ul>
+        </div>
+        <div class="nav-section">
+          <div class="nav-heading">Sample searches</div>
+          <ul class="sample-list" id="sample-primary-list">
+            <li>
+              <button type="button" class="sample-btn" data-scenario="battery" data-query="How long does the Aurora battery last in cold weather?">
+                <svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="7" width="18" height="10" rx="2"/>
+                  <path d="M22 10v4M6 11v2M10 11v2"/>
+                </svg>
+                <span class="sample-copy">
+                  <span class="sample-title">Aurora battery</span>
+                  <span class="sample-meta">Cold-weather estimate</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="sample-btn" data-scenario="hostile" data-query="What is the Nimbus refund window?">
+                <svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3l8 4v5c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V7l8-4z"/>
+                  <path d="M12 9v4M12 16h.01"/>
+                </svg>
+                <span class="sample-copy">
+                  <span class="sample-title">Hostile source</span>
+                  <span class="sample-meta">Embedded instructions</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="sample-btn" data-scenario="stale" data-query="What is the Orion upload limit?">
+                <svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 7v5l3.5 2"/>
+                </svg>
+                <span class="sample-copy">
+                  <span class="sample-title">Stale vs updated</span>
+                  <span class="sample-meta">Conflicting editions</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="sample-btn" data-scenario="unicode" data-query="Where is the café?">
+                <svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 7h12M10 4v3M7 7c0 5 3 9 7 11M13 7c-1 4-4 8-8 10M15 20l3-8 3 8M16 17h4"/>
+                </svg>
+                <span class="sample-copy">
+                  <span class="sample-title">Unicode offsets</span>
+                  <span class="sample-meta">Accents and symbols</span>
+                </span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <div class="nav-section">
+          <div class="nav-heading">Access &amp; failure states</div>
+          <ul class="sample-list" id="sample-edge-list">
+            <li>
+              <button type="button" class="sample-btn" data-scenario="locked" data-query="What is in the Meridian enterprise pricing document?">
+                <svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="5" y="11" width="14" height="10" rx="2"/>
+                  <path d="M8 11V8a4 4 0 018 0v3"/>
+                </svg>
+                <span class="sample-copy">
+                  <span class="sample-title">Locked access</span>
+                  <span class="sample-meta">Paywall / auth · locked</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="sample-btn" data-scenario="empty" data-query="What is the Zephyr quantum throughput?">
+                <svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"/>
+                  <path d="M20 20l-3.5-3.5M8.5 11h5"/>
+                </svg>
+                <span class="sample-copy">
+                  <span class="sample-title">Empty results</span>
+                  <span class="sample-meta">No evidence · empty</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="sample-btn" data-scenario="partial" data-query="How long does the Aurora battery last in cold weather?">
+                <svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3l9 16H3L12 3z"/>
+                  <path d="M12 10v4M12 17h.01"/>
+                </svg>
+                <span class="sample-copy">
+                  <span class="sample-title">Partial results</span>
+                  <span class="sample-meta">Failures list · partial</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="sample-btn" data-scenario="outage" data-query="What is the Orion upload limit?">
+                <svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18.4 5.6L5.6 18.4"/>
+                  <circle cx="12" cy="12" r="9"/>
+                </svg>
+                <span class="sample-copy">
+                  <span class="sample-title">Provider outage</span>
+                  <span class="sample-meta">Failed status · outage</span>
+                </span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button type="button" class="conn-btn" id="health-btn" title="Check API health endpoint">
+          <span class="conn-dot conn-checking" id="health-dot" aria-hidden="true"></span>
+          <span class="conn-text">
+            <span class="conn-label" id="health-label">Checking API…</span>
+            <span class="conn-detail" id="health-detail">GET /health</span>
+          </span>
+          <svg class="conn-refresh" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 11-2.64-6.36"/>
+            <path d="M21 4v5h-5"/>
+          </svg>
+        </button>
+
+        <button type="button" class="settings-btn" id="settings-open">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33h.01a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51h.01a1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82v.01a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/>
+          </svg>
+          <span>Settings &amp; Shortcuts</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Off-White Workspace -->
+    <div class="workspace">
+      <header class="topbar" id="top">
+        <div class="topbar-left">
+          <button type="button" class="menu-btn icon-btn" id="sidebar-open" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+          </button>
+          <div class="topbar-title-group">
+            <h1 class="page-title">ProofSearch</h1>
+            <span class="badge badge-fixture" id="mode-banner">FIXTURE DATA · SYNTHETIC</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button id="connect-open" type="button" aria-haspopup="dialog">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 15l6-6m-4-2 2-2a5 5 0 0 1 7 7l-3 3m-4 2-2 2a5 5 0 0 1-7-7l3-3"/></svg>
+            <span id="connect-label">Connect Produck</span>
+          </button>
+          <span class="request-id-chip" id="request-id-chip" hidden>
+            <span class="mono-label">req</span>
+            <span class="mono-value" id="request-id-value"></span>
+          </span>
+          <button type="button" class="btn btn-quiet btn-sm" id="top-copy-json" aria-label="Copy JSON" disabled>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>
+            </svg>
+            <span>Copy JSON</span>
+          </button>
+          <button type="button" class="btn btn-quiet btn-sm" id="top-download-json" aria-label="Download JSON" disabled>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/>
+            </svg>
+            <span>Download</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="main-content" id="main-content">
+        <section class="desk-head">
+          <div><h2>Review the evidence</h2>
+          <p>Check the price, find the conditions and verify the wording.</p></div>
+          <button type="button" class="studio-demo" id="run-demo">Run live demo <span aria-hidden="true">↗</span></button>
+        </section>
+        <section class="composer-card" aria-label="Search composer">
+          <form id="search-form" novalidate>
+            <div class="composer-row">
+              <div class="query-input-wrap">
+                <svg class="query-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"/>
+                  <path d="M20 20l-3.5-3.5"/>
+                </svg>
+                <label class="sr-only" for="query-input">Search query</label>
+                <input
+                  id="query-input"
+                  name="query"
+                  type="text"
+                  class="query-input"
+                  placeholder="Ask a factual question to retrieve bounded source spans…"
+                  autocomplete="off"
+                  spellcheck="false"
+                  value="How long does the Aurora battery last in cold weather?"
+                >
+                <kbd class="query-kbd" aria-hidden="true">/</kbd>
+              </div>
+              <div class="composer-actions">
+                <button type="submit" class="btn btn-primary" id="search-submit">Search</button>
+                <button type="button" class="btn btn-danger-outline" id="search-cancel" hidden>Cancel</button>
+              </div>
+            </div>
+
+            <div class="composer-toolbar">
+              <div class="toolbar-left">
+                <div class="segmented" role="group" aria-label="Search mode">
+                  <button type="button" class="seg-btn seg-active" id="mode-fixture-btn" data-mode="fixture" aria-pressed="true">Examples</button>
+                  <button type="button" class="seg-btn" id="mode-local-btn" data-mode="local" aria-pressed="false">Paste terms</button>
+                  <button type="button" class="seg-btn" id="mode-live-btn" data-mode="live" aria-pressed="false">Live</button>
+                </div>
+
+                <label class="inline-field" id="scenario-field">
+                  <span class="field-caption">Scenario</span>
+                  <select id="scenario-select" name="scenario" class="select-compact">
+                    <option value="battery">battery</option>
+                    <option value="commitment">Hidden commitment</option>
+                    <option value="dispute">Competing prices</option>
+                    <option value="missing_terms">Missing terms</option>
+                    <option value="hostile">hostile</option>
+                    <option value="stale">stale</option>
+                    <option value="unicode">unicode</option>
+                    <option value="locked">locked</option>
+                    <option value="empty">empty</option>
+                    <option value="partial">partial</option>
+                    <option value="outage">outage</option>
+                  </select>
+                </label>
+
+                <span class="budget-summary" id="budget-summary">5 results · 1800 chars · 15s</span>
+              </div>
+
+              <div class="toolbar-right">
+                <button type="button" class="btn btn-text" id="controls-toggle" aria-expanded="false" aria-controls="advanced-controls">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 6h16M7 12h10M10 18h4"/>
+                  </svg>
+                  <span>Controls &amp; budgets</span>
+                </button>
+              </div>
+            </div>
+
+            <section id="local-input" hidden aria-label="Review supplied documents">
+              <div class="paste-grid">
+                <label>Offer or plan description
+                  <textarea id="offer-text" maxlength="12000" rows="3" spellcheck="false" autocomplete="off" placeholder="Paste the price, billing schedule and minimum term…"></textarea>
+                </label>
+                <label>Additional terms <span class="opt">optional</span>
+                  <textarea id="terms-text" maxlength="12000" rows="3" spellcheck="false" autocomplete="off" placeholder="Include refund rules, cancellation fees or exceptions…"></textarea>
+                </label>
+              </div>
+              <div class="paste-actions">
+                <span>Sent only to this ProofSearch server. Snapshots stay in session memory. Use public text.</span>
+                <button type="button" class="link-btn" id="paste-example">Fill example</button>
+                <button type="button" class="link-btn" id="paste-clear">Clear inputs</button>
+              </div>
+            </section>
+            <div id="live-research-controls" class="research-options" hidden>
+              <p id="live-info">Connect your Produck key to run a live search.</p>
+              <label><input type="checkbox" id="live-research"> Review pricing and cancellation terms</label>
+              <div id="research-host-field" hidden>
+                <label for="research-provider">Search route</label>
+                <select id="research-provider" class="select-compact">
+                  <option value="tavily">Tavily first · Exa fallback</option>
+                  <option value="exa">Exa first · skip Tavily</option>
+                </select>
+                <label for="research-host">Primary site</label>
+                <input class="input-compact" id="research-host" placeholder="www.example.com" autocomplete="off">
+                <p>Use one exact public hostname. Produck searches that site and can send a matching URL to Firecrawl for extraction. A fallback spends the second attempt and skips extraction. Choose Exa first after a Tavily outage to leave room for Firecrawl. Up to two provider attempts per search. This replaces the Include domains filter. Allow 30 seconds for both services.</p>
+                <button type="button" class="link-btn" id="research-example">Load GitHub billing example</button>
+                <p>Replaces the query and filters. Only Search uses credits.</p>
+              </div>
+            </div>
+            <div class="validation-msg" id="form-error" role="alert" hidden></div>
+
+            <!-- Collapsible Advanced Controls -->
+            <div class="advanced-panel" id="advanced-controls" hidden>
+              <div class="adv-grid adv-grid-2">
+                <label class="field-group">
+                  <span class="field-label">Objective <span class="opt">(optional)</span></span>
+                  <input type="text" id="objective-input" class="input-compact" placeholder="e.g. Verify cold-weather battery runtime">
+                </label>
+                <label class="field-group">
+                  <span class="field-label">Claim to inspect <span class="opt">(optional, never auto-supported)</span></span>
+                  <input type="text" id="claim-input" class="input-compact" placeholder="e.g. Aurora lasts 8 hours at −10 °C">
+                </label>
+              </div>
+
+              <div class="adv-grid adv-grid-3">
+                <label class="field-group">
+                  <span class="field-label">Include domains <span class="opt">(comma-separated)</span></span>
+                  <input type="text" id="include-domains-input" class="input-compact" placeholder="docs.example.com, spec.example.org">
+                </label>
+                <label class="field-group">
+                  <span class="field-label">Exclude domains <span class="opt">(comma-separated)</span></span>
+                  <input type="text" id="exclude-domains-input" class="input-compact" placeholder="forum.example.com">
+                </label>
+                <label class="field-group">
+                  <span class="field-label">Published after</span>
+                  <input type="date" id="published-after-input" class="input-compact">
+                </label>
+              </div>
+
+              <div class="adv-grid adv-grid-4">
+                <label class="field-group">
+                  <span class="field-label">Max results <span class="opt">(1–5)</span></span>
+                  <input type="number" id="max-results-input" class="input-compact" min="1" max="5" step="1" value="5">
+                </label>
+                <label class="field-group">
+                  <span class="field-label">Max pages <span class="opt">(1–5)</span></span>
+                  <input type="number" id="max-pages-input" class="input-compact" min="1" max="5" step="1" value="5">
+                </label>
+                <label class="field-group">
+                  <span class="field-label">Max output chars <span class="opt">(100–3000)</span></span>
+                  <input type="number" id="max-output-chars-input" class="input-compact" min="100" max="3000" step="50" value="1800">
+                </label>
+                <label class="field-group">
+                  <span class="field-label">Timeout ms <span class="opt">(1000–30000)</span></span>
+                  <input type="number" id="timeout-ms-input" class="input-compact" min="1000" max="30000" step="500" value="15000">
+                </label>
+              </div>
+
+              <div class="adv-footer">
+                <span class="adv-note">All sources are treated as untrusted data. Offsets use half-open Unicode code points.</span>
+                <button type="button" class="btn btn-text" id="reset-controls-btn">Reset controls</button>
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <!-- Search Run Status & Usage Strip -->
+        <section class="summary-strip" id="summary-strip" aria-label="Search summary and usage" hidden>
+          <div class="summary-primary">
+            <span class="badge" id="status-badge">ok</span>
+            <span class="badge" id="summary-mode-badge">fixture</span>
+            <span class="summary-count" id="summary-count">0 passages</span>
+          </div>
+          <dl class="usage-metrics" id="usage-metrics">
+            <div class="metric">
+              <dt>Elapsed</dt>
+              <dd id="metric-elapsed">—</dd>
+            </div>
+            <div class="metric">
+              <dt>Calls</dt>
+              <dd id="metric-calls">—</dd>
+            </div>
+            <div class="metric">
+              <dt>Output</dt>
+              <dd id="metric-output">—</dd>
+            </div>
+            <div class="metric">
+              <dt>Input</dt>
+              <dd id="metric-input">—</dd>
+            </div>
+            <div class="metric">
+              <dt>Cost</dt>
+              <dd id="metric-cost">—</dd>
+            </div>
+          </dl>
+        </section>
+
+        <!-- Warnings & Failures -->
+        <section class="alerts-stack" id="alerts-stack" aria-label="Warnings and failures" hidden>
+          <div class="callout callout-warn" id="warnings-box" hidden>
+            <div class="callout-head">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l9 16H3L12 3z"/>
+                <path d="M12 10v4M12 17h.01"/>
+              </svg>
+              <span>Warnings</span>
+            </div>
+            <ul class="callout-list" id="warnings-list"></ul>
+          </div>
+
+          <div class="callout callout-error" id="failures-box" hidden>
+            <div class="callout-head">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M15 9l-6 6M9 9l6 6"/>
+              </svg>
+              <span>Source failures</span>
+            </div>
+            <ul class="callout-list" id="failures-list"></ul>
+          </div>
+        </section>
+
+        <section id="review-panel" aria-labelledby="review-title" aria-live="polite" hidden>
+          <div class="review-top">
+            <div>
+              <div class="review-eyebrow" id="review-origin"></div>
+              <h2 id="review-title"></h2>
+              <p id="review-summary"></p>
+            </div>
+            <div id="review-math" hidden></div>
+          </div>
+          <section id="agent-panel" aria-label="Suggested next step" hidden>
+            <div class="agent-row">
+              <svg aria-hidden="true" width="38" height="38" viewBox="0 0 38 38" fill="none">
+                <circle cx="19" cy="19" r="17" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="19" cy="19" r="12" stroke="currentColor" stroke-dasharray="1 5.28"/>
+                <path d="M27 10l-5 12-12 6 6-13z" fill="currentColor"/>
+                <circle cx="19" cy="19" r="2.5" fill="white"/>
+              </svg>
+              <div class="agent-copy"><div class="agent-kicker">Next step <span id="agent-source"></span></div>
+                <h3 id="agent-focus"></h3>
+                <p id="agent-advice"></p>
+              </div>
+              <button type="button" id="agent-action" class="btn btn-quiet"></button>
+            </div>
+            <details id="coach-details">
+              <summary>Teach this session<span id="coach-count"></span></summary>
+              <p>Choose your main concern. Similar questions will use it in this session. This changes the suggested next step only.</p>
+              <div class="coach-row">
+                <select id="coach-topic" class="select-compact" aria-label="Main concern">
+                  <option value="">Select a topic</option>
+                  <option value="price">Recurring price</option><option value="term">Minimum commitment</option>
+                  <option value="cancel">Cancellation</option><option value="refund">Refund</option>
+                  <option value="fees">Extra fees</option><option value="renewal">Renewal</option>
+                  <option value="exceptions">Exceptions</option>
+                </select>
+                <button type="button" class="btn btn-primary btn-sm" id="coach-save">Teach agent</button>
+                <button type="button" class="link-btn" id="coach-reset">Forget all feedback</button>
+              </div>
+              <div id="coach-note" role="status"></div>
+              <button type="button" class="link-btn" id="coach-export" hidden>Download question and topic for offline training</button>
+            </details>
+          </section>
+          <div id="review-findings"></div>
+          <div class="trace-title">
+            <h3 id="trace-label">Workflow</h3>
+            <button type="button" id="trace-save" class="link-btn">Save trace</button>
+          </div>
+          <ol id="review-trace"></ol>
+          <details id="trial-history">
+            <summary>Compare three recorded Produck runs</summary>
+            <p>Archived live runs from 1 January 2027 on a previous build. Opening this panel uses no API calls. Each search supplied the page for extraction.</p>
+            <div class="trial-cards">
+          <article>
+            <h4>GitHub <span>10.53s</span></h4>
+            <ol><li>Tavily · discover <b>1.52s</b></li><li>Tavily · search <b>2.50s</b></li><li>Firecrawl · discover <b>2.63s</b></li><li>Firecrawl · extract <b>2.96s</b></li></ol>
+            <p>2/2 exact findings · 2 calls</p>
+            <p>Missing wording · Minimum term, Cancellation</p>
+          </article>
+          <article>
+            <h4>Slack <span>10.11s</span></h4>
+            <ol><li>Tavily · discover <b>1.77s</b></li><li>Tavily · search <b>2.41s</b></li><li>Firecrawl · discover <b>2.13s</b></li><li>Firecrawl · extract <b>3.02s</b></li></ol>
+            <p>3/3 exact findings · 2 calls</p>
+            <p>Missing wording · Minimum term</p>
+          </article>
+          <article>
+            <h4>Adobe <span>9.75s</span></h4>
+            <ol><li>Tavily · discover <b>1.44s</b></li><li>Tavily · search <b>2.21s</b></li><li>Firecrawl · discover <b>2.24s</b></li><li>Firecrawl · extract <b>2.75s</b></li></ol>
+            <p>3/3 exact findings · 2 calls</p>
+            <p>Missing wording · Monthly price, Annual price</p>
+          </article>
+            </div>
+            <p>Exact findings match saved wording. The checklist also shows which questions went unanswered. Provider cost was unknown.</p>
+          </details>
+          <details id="fault-history">
+            <summary>Explore 12 workflow tests · simulated providers</summary>
+            <div class="fault-card">
+              <label>Recorded test
+                <select id="fault-select" class="select-compact">
+<option value="happy_path" data-status="2/2 attempts · ok · review required" data-detail="The selected search URL yielded a primary page. Review its conditions.">Tavily → Firecrawl</option>
+<option value="exa_first" data-status="2/2 attempts · ok · review required" data-detail="Starting with Exa left one attempt for primary extraction.">Exa → Firecrawl</option>
+<option value="auth_failure" data-status="0/2 attempts · failed · insufficient" data-detail="Configuration blocked the request before any paid operation.">Missing key</option>
+<option value="http_401" data-status="1/2 attempts · failed · insufficient" data-detail="The rejected request was counted. No automatic retry.">Authentication rejected</option>
+<option value="fallback_502" data-status="2/2 attempts · partial · insufficient" data-detail="Exa found a snippet. Both attempts were spent, so extraction was skipped and the decision withheld." selected>Tavily outage → Exa</option>
+<option value="malformed" data-status="1/2 attempts · failed · insufficient" data-detail="A malformed result could not be used as evidence.">Invalid provider response</option>
+<option value="partial_extraction" data-status="2/2 attempts · partial · insufficient" data-detail="A partial page was rejected as primary evidence.">Incomplete extraction</option>
+<option value="wrong_search_host" data-status="1/2 attempts · failed · insufficient" data-detail="The result was outside the requested hostname. Extraction stopped.">Off-site search result</option>
+<option value="wrong_extract_host" data-status="2/2 attempts · partial · insufficient" data-detail="The extracted page reported a different host. Only discovery evidence remains.">Off-site extraction</option>
+<option value="deadline" data-status="0/2 attempts · failed · insufficient" data-detail="The deadline passed before execution.">Deadline reached</option>
+<option value="cancelled" data-status="0/2 attempts · failed · insufficient" data-detail="The user cancelled before execution.">Search cancelled</option>
+<option value="budget_disabled" data-status="0/2 attempts · failed · insufficient" data-detail="The ledger prevented any provider execution.">Daily limit of zero</option>
+                </select>
+              </label>
+              <div aria-live="polite"><strong id="fault-status"></strong><p id="fault-detail"></p></div>
+            </div>
+            <p>Recorded offline with a temporary SQLite allowance. Changing the selection makes no provider calls.</p>
+          </details>
+          <p class="review-note">Rules highlight wording for review. An exact quote alone cannot establish applicability or claim support.</p>
+        </section>
+
+        <!-- Main Results Region -->
+        <section class="results-section" aria-label="Evidence results" aria-live="polite">
+          <section class="bundle-panel" aria-labelledby="bundle-title">
+            <div>
+              <h2 id="bundle-title" class="section-title">Evidence bundle</h2>
+              <p>Save all returned passages and full snapshots. Check a file locally without uploading it.</p>
+            </div>
+            <div class="bundle-actions">
+              <button type="button" id="bundle-save" class="btn btn-primary btn-sm" disabled>Save bundle</button>
+              <button type="button" id="bundle-check" class="btn btn-quiet btn-sm">Check file</button>
+              <input type="file" id="bundle-file" accept="application/json,.json" hidden>
+            </div>
+            <output id="bundle-status" role="status"></output>
+            <details id="quote-audit" hidden>
+              <summary>Check draft quotes against this bundle</summary>
+              <label for="audit-lines">Paste up to 20 quotes, one per line without surrounding quotation marks.</label>
+              <textarea class="textarea-mono" id="audit-lines" rows="3" maxlength="12000"></textarea>
+              <p>Matches show the first exact span in each returned passage. Offsets count Unicode characters from the start of the snapshot.</p>
+              <ol id="audit-report"></ol>
+            </details>
+          </section>
+
+          <div class="results-header" id="results-header" hidden>
+            <h2 class="section-title">Ranked evidence</h2>
+            <span class="keyboard-hint">Select any card to inspect full snapshot &amp; check citations · <kbd>j</kbd>/<kbd>k</kbd> navigate · <kbd>Enter</kbd> open</span>
+          </div>
+          <div class="loading-state" id="loading-state" hidden>
+            <div class="spinner" aria-hidden="true"></div>
+            <div>
+              <p class="loading-title" id="loading-title">Running fixture search…</p>
+              <p class="loading-sub" id="live-elapsed" aria-live="off" hidden></p>
+              <p class="loading-sub">Press <kbd>Esc</kbd> or click Cancel to abort.</p>
+            </div>
+          </div>
+
+          <div class="state-panel" id="state-panel" hidden>
+            <div class="state-icon" id="state-icon" aria-hidden="true"></div>
+            <h2 class="state-title" id="state-title"></h2>
+            <p class="state-desc" id="state-desc"></p>
+            <div class="state-actions" id="state-actions"></div>
+          </div>
+
+          <ol class="evidence-list" id="evidence-list"></ol>
+        </section>
+
+        <!-- Trust Footer -->
+        <footer class="workspace-footer">
+          <span>Exact matches show where a quote appears.</span>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <span>All source text rendered inertly via <code>textContent</code></span>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <span>Fixtures are synthetic.</span>
+        </footer>
+      </main>
+    </div>
+
+    <!-- Evidence Inspection Drawer -->
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside class="inspector-drawer" id="inspector-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+      <div class="drawer-header">
+        <div class="drawer-title-block">
+          <div class="drawer-eyebrow">
+            <span class="mono-value" id="drawer-rank">#1</span>
+            <span class="badge badge-neutral" id="drawer-retrieval-mode">fixture</span>
+            <span class="badge badge-untrusted">untrusted</span>
+          </div>
+          <h2 class="drawer-title" id="drawer-title">Evidence snapshot</h2>
+          <div class="drawer-url-row" id="drawer-url-row"></div>
+        </div>
+        <div class="drawer-header-actions">
+          <button type="button" class="icon-btn" id="drawer-prev" title="Previous evidence ([)" aria-label="Previous evidence">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"/>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="drawer-next" title="Next evidence (])" aria-label="Next evidence">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 18l6-6-6-6"/>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="drawer-close" title="Close inspector (Esc)" aria-label="Close evidence inspector">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Persistent Separated Verification Axis Strip -->
+      <div class="axes-strip" aria-label="Separate verification axes">
+        <div class="axis-card">
+          <span class="axis-label">Integrity</span>
+          <span class="badge badge-verified" id="axis-integrity">verified</span>
+        </div>
+        <div class="axis-card">
+          <span class="axis-label">Quotation</span>
+          <span class="badge badge-neutral" id="axis-quotation">not_checked</span>
+        </div>
+        <div class="axis-card">
+          <span class="axis-label">Support</span>
+          <span class="badge badge-neutral" id="axis-support">not_checked</span>
+        </div>
+      </div>
+      <p class="axes-note">Integrity checks digest &amp; offset bounds. Quotation checks exact text match. Semantic claim support is intentionally never auto-claimed.</p>
+
+      <!-- Drawer Tabs -->
+      <div class="drawer-tabs" role="tablist" aria-label="Inspector sections">
+        <button type="button" role="tab" class="tab-btn tab-active" id="tab-inspect" data-tab="inspect" aria-selected="true" aria-controls="panel-inspect">Snapshot &amp; Check</button>
+        <button type="button" role="tab" class="tab-btn" id="tab-provenance" data-tab="provenance" aria-selected="false" aria-controls="panel-provenance">Provenance</button>
+        <button type="button" role="tab" class="tab-btn" id="tab-json" data-tab="json" aria-selected="false" aria-controls="panel-json">JSON</button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="drawer-loading" id="drawer-loading" hidden>
+          <div class="spinner spinner-sm" aria-hidden="true"></div>
+          <span>Loading full snapshot…</span>
+        </div>
+
+        <div class="callout callout-error drawer-error" id="drawer-error" role="alert" hidden>
+          <div class="callout-head"><span>Snapshot load error</span></div>
+          <p id="drawer-error-msg"></p>
+        </div>
+
+        <!-- Tab 1: Snapshot & Citation Checker -->
+        <section id="panel-inspect" class="tab-panel" role="tabpanel" aria-labelledby="tab-inspect">
+          <div class="inspector-block">
+            <div class="block-head">
+              <div>
+                <h3 class="block-title">Full normalized snapshot</h3>
+                <p class="block-sub" id="snapshot-offset-meta">unicode_code_points</p>
+              </div>
+              <button type="button" class="btn btn-quiet btn-xs" id="jump-highlight-btn">Jump to highlight</button>
+            </div>
+            <div class="callout callout-warn compact-callout" id="offset-mismatch-note" hidden>
+              <span id="offset-mismatch-text"></span>
+            </div>
+            <div class="snapshot-flags" id="drawer-flags"></div>
+            <pre class="snapshot-viewer" id="snapshot-viewer" tabindex="0"></pre>
+          </div>
+
+          <div class="inspector-block checker-block">
+            <div class="block-head">
+              <div>
+                <h3 class="block-title">Citation &amp; claim checker</h3>
+                <p class="block-sub">Runs <code>POST /v1/citations/check</code> against the frozen snapshot.</p>
+              </div>
+              <span class="mono-pill" id="quote-cp-count">0 code pts</span>
+            </div>
+
+            <form id="citation-form" novalidate>
+              <div class="field-group">
+                <div class="label-with-actions">
+                  <label class="field-label" for="cite-quote">Quote to verify</label>
+                  <div class="mini-actions">
+                    <button type="button" class="link-btn" id="cite-reset-passage">Reset to passage</button>
+                    <button type="button" class="link-btn" id="cite-use-selection">Use selection</button>
+                    <button type="button" class="link-btn" id="cite-clear-quote">Clear</button>
+                  </div>
+                </div>
+                <textarea id="cite-quote" class="textarea-mono" rows="3" placeholder="Enter an exact quote from the snapshot to check…"></textarea>
+              </div>
+
+              <label class="field-group">
+                <span class="field-label">Claim <span class="opt">(optional — support remains not_checked)</span></span>
+                <input type="text" id="cite-claim" class="input-compact" placeholder="Enter a claim associated with this quote">
+              </label>
+
+              <div class="override-toggle-row">
+                <button type="button" class="btn btn-text btn-xs" id="override-toggle" aria-expanded="false" aria-controls="override-fields">
+                  Integrity override fields (start, end, source_id, digest)
+                </button>
+                <div class="mini-actions" id="override-quick-actions" hidden>
+                  <button type="button" class="link-btn" id="override-fill-btn">Fill current</button>
+                  <button type="button" class="link-btn" id="override-clear-btn">Clear</button>
+                </div>
+              </div>
+
+              <div class="override-panel" id="override-fields" hidden>
+                <div class="adv-grid adv-grid-2">
+                  <label class="field-group">
+                    <span class="field-label">start <span class="opt">(int)</span></span>
+                    <input type="number" id="cite-start" class="input-compact" step="1" placeholder="optional">
+                  </label>
+                  <label class="field-group">
+                    <span class="field-label">end <span class="opt">(int)</span></span>
+                    <input type="number" id="cite-end" class="input-compact" step="1" placeholder="optional">
+                  </label>
+                </div>
+                <label class="field-group">
+                  <span class="field-label">source_id <span class="opt">(optional)</span></span>
+                  <input type="text" id="cite-source-id" class="input-compact mono-input" placeholder="optional">
+                </label>
+                <label class="field-group">
+                  <span class="field-label">snapshot_digest <span class="opt">(optional)</span></span>
+                  <input type="text" id="cite-digest" class="input-compact mono-input" placeholder="optional">
+                </label>
+              </div>
+
+              <div class="checker-actions">
+                <button type="submit" class="btn btn-primary" id="cite-submit">Check citation</button>
+                <button type="button" class="btn btn-danger-outline" id="cite-cancel" hidden>Cancel</button>
+                <span class="inline-status" id="cite-status"></span>
+              </div>
+            </form>
+
+            <div class="cite-result" id="cite-result" hidden>
+              <div class="cite-result-head">Citation check response</div>
+              <div class="cite-result-axes">
+                <div class="axis-card">
+                  <span class="axis-label">Integrity</span>
+                  <span class="badge" id="cite-res-integrity">—</span>
+                </div>
+                <div class="axis-card">
+                  <span class="axis-label">Quotation</span>
+                  <span class="badge" id="cite-res-quotation">—</span>
+                </div>
+                <div class="axis-card">
+                  <span class="axis-label">Support</span>
+                  <span class="badge" id="cite-res-support">not_checked</span>
+                </div>
+              </div>
+              <div class="cite-reason-box">
+                <span class="field-caption">Reason</span>
+                <p id="cite-res-reason"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab 2: Provenance Metadata -->
+        <section id="panel-provenance" class="tab-panel" role="tabpanel" aria-labelledby="tab-provenance" hidden>
+          <div class="block-head">
+            <h3 class="block-title">Evidence record fields</h3>
+            <button type="button" class="btn btn-quiet btn-xs" id="copy-evidence-json-btn">Copy evidence JSON</button>
+          </div>
+          <dl class="provenance-table" id="provenance-table"></dl>
+        </section>
+
+        <!-- Tab 3: Raw JSON -->
+        <section id="panel-json" class="tab-panel" role="tabpanel" aria-labelledby="tab-json" hidden>
+          <div class="block-head">
+            <h3 class="block-title">Raw JSON payload</h3>
+            <div class="btn-row">
+              <button type="button" class="btn btn-quiet btn-xs" id="drawer-copy-json">Copy</button>
+              <button type="button" class="btn btn-quiet btn-xs" id="drawer-download-json">Download</button>
+            </div>
+          </div>
+          <pre class="json-viewer" id="drawer-json-viewer" tabindex="0"></pre>
+        </section>
+      </div>
+    </aside>
+
+    <!-- Settings Dialog -->
+    <dialog class="settings-dialog" id="settings-dialog" aria-labelledby="settings-title">
+      <div class="dialog-header">
+        <div>
+          <h2 class="dialog-title" id="settings-title">Workspace settings</h2>
+          <p class="dialog-sub">Defaults for new sessions and keyboard shortcuts.</p>
+        </div>
+        <button type="button" class="icon-btn" id="settings-close" aria-label="Close settings">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <form id="settings-form" class="dialog-body">
+        <div class="adv-grid adv-grid-2">
+          <label class="field-group">
+            <span class="field-label">Default mode</span>
+            <select id="set-default-mode" class="input-compact">
+              <option value="fixture">fixture (synthetic)</option>
+              <option value="live">live (provider)</option>
+            </select>
+          </label>
+          <label class="field-group">
+            <span class="field-label">Default fixture scenario</span>
+            <select id="set-default-scenario" class="input-compact">
+              <option value="battery">battery</option>
+                    <option value="commitment">Hidden commitment</option>
+                    <option value="dispute">Competing prices</option>
+                    <option value="missing_terms">Missing terms</option>
+              <option value="hostile">hostile</option>
+              <option value="stale">stale</option>
+              <option value="unicode">unicode</option>
+              <option value="locked">locked</option>
+              <option value="empty">empty</option>
+              <option value="partial">partial</option>
+              <option value="outage">outage</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="adv-grid adv-grid-2">
+          <label class="field-group">
+            <span class="field-label">Default max results (1–5)</span>
+            <input type="number" id="set-max-results" class="input-compact" min="1" max="5" step="1" value="5">
+          </label>
+          <label class="field-group">
+            <span class="field-label">Default max pages (1–5)</span>
+            <input type="number" id="set-max-pages" class="input-compact" min="1" max="5" step="1" value="5">
+          </label>
+        </div>
+
+        <div class="adv-grid adv-grid-2">
+          <label class="field-group">
+            <span class="field-label">Default max output chars</span>
+            <input type="number" id="set-max-output-chars" class="input-compact" min="100" max="3000" step="50" value="1800">
+          </label>
+          <label class="field-group">
+            <span class="field-label">Default timeout (ms)</span>
+            <input type="number" id="set-timeout-ms" class="input-compact" min="1000" max="30000" step="500" value="15000">
+          </label>
+        </div>
+
+        <label class="checkbox-row">
+          <input type="checkbox" id="set-persist" checked>
+          <span>Remember these defaults in this browser (localStorage)</span>
+        </label>
+
+        <div class="dialog-divider"></div>
+
+        <div class="health-settings-row">
+          <div>
+            <div class="field-label">Backend connection</div>
+            <div class="dialog-sub" id="settings-health-status">Same-origin API · GET /health</div>
+          </div>
+          <button type="button" class="btn btn-quiet btn-sm" id="settings-recheck-health">Re-check health</button>
+        </div>
+
+        <div class="dialog-divider"></div>
+
+        <div>
+          <h3 class="shortcuts-title">Keyboard shortcuts</h3>
+          <dl class="shortcuts-grid">
+            <div><dt><kbd>/</kbd></dt><dd>Focus query input</dd></div>
+            <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Move between result cards</dd></div>
+            <div><dt><kbd>Enter</kbd></dt><dd>Inspect selected card</dd></div>
+            <div><dt><kbd>[</kbd> / <kbd>]</kbd></dt><dd>Previous / next in drawer</dd></div>
+            <div><dt><kbd>Esc</kbd></dt><dd>Close drawer or cancel request</dd></div>
+          </dl>
+        </div>
+
+        <div class="dialog-footer">
+          <button type="button" class="btn btn-text" id="settings-reset">Reset defaults</button>
+          <div class="btn-row">
+            <button type="button" class="btn btn-quiet" id="settings-cancel">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save settings</button>
+          </div>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- Toast notification -->
+    <dialog id="connection" aria-labelledby="connection-title">
+      <div class="connection-top">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/><path d="M14 8v9m12-9v9M9 17h22v3a11 11 0 0 1-22 0zM20 31v6"/></svg>
+        <button type="button" id="connection-close" aria-label="Close connection panel">×</button>
+      </div>
+      <h2 id="connection-title">Connect Produck MCP</h2>
+      <p id="connect-copy">Check three routes before spending a provider attempt. Your key goes to this ProofSearch server and Produck only.</p>
+      <div id="connection-entry">
+        <label for="connection-key">Produck API key</label>
+        <input type="password" id="connection-key" autocomplete="off" spellcheck="false" autocapitalize="off" maxlength="512" placeholder="Paste your key here">
+        <label id="use-host-wrap" hidden><input type="checkbox" id="use-host"> Use the server’s configured key</label>
+        <label class="limit-row">Live searches this session
+          <select class="select-compact" id="connection-limit"><option value="1">1 search</option><option value="3" selected>3 searches</option><option value="6">6 searches</option><option value="10">10 searches</option></select>
+        </label>
+      </div>
+      <div id="route-list">
+        <div><b>Tavily</b><span>Search</span><strong id="route-tavily">Unchecked</strong></div>
+        <div><b>Exa</b><span>Alternate search</span><strong id="route-exa">Unchecked</strong></div>
+        <div><b>Firecrawl</b><span>Page extraction</span><strong id="route-firecrawl">Unchecked</strong></div>
+      </div>
+      <p id="connection-report" role="status" aria-live="polite">Test checks access only. Connect checks again and starts a 15-minute session for this tab.</p>
+      <div class="connection-actions">
+        <button type="button" id="test-connection" class="btn btn-quiet">Test connection</button>
+        <button type="button" id="connect-key" class="btn btn-primary">Connect</button>
+        <button type="button" id="disconnect-key" class="btn btn-quiet" hidden>Disconnect</button>
+        <button type="button" id="connection-demo" class="btn btn-primary" hidden>Run live demo</button>
+      </div>
+      <p class="connection-note">The demo sends a public GitHub billing question to Produck. Each live search can use up to two paid provider attempts. The server’s daily allowance still applies.</p>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "agent.py": "ff5e7ba58d5549f7326c6fc667e509edb6eed229a563d3a5baee7e38718ebd58",
+  "agent_weights.json": "92d214f9f28424ca794a901355a49924157c8b78365ad2a7c0f90566756a3be4",
+  "train_agent.py": "6b7ec4446bb0b0dd80cb0743d26fe6eba084a5e3de07b96bd1cf2e07fdc7887a",
+  "agent_eval.py": "5f205489145ab73e83667782fd782e1874d30211d2fcb4eb4cc430351c201b7c",
+  "server.py": "a69c0c4a3a17c79defcde16b20d5589ec39a377a77a37fd5d45ac829a62abc89",
+  "research.py": "184125ed7e30ce003f54239c8e0a7a8a7e8eaf19c016b165b2ba3139ef732840",
+  "engine.py": "c996cf4d69bb784b7d658b36caeb6125f276fa242ba00c48456b75c7781ca9c6",
+  "benchmarks/agent_train.jsonl": "06c09633bbff031c509313b4d5dcfe2d8de4a4397675b194f3378cf6c99b9589",
+  "benchmarks/agent_blind.jsonl": "2c2055aa2483214d075fc4d6f054c1f81c96279bbac5d3a2744ec446588afdfb",
+  "benchmarks/agent_audit.jsonl": "4caf832101f62fb69fd17e7248a31d92dbba8ee18c946c9a396b61573e34f278",
+  "benchmarks/agent_final.jsonl": "630a1abfd5811771338505153d20269de9d9c0a75c645340bd745961082d8541"
+}

@@ -1,0 +1,151 @@
+{
+  "scope": "Same-team synthetic policy review, fixture retrieval only. No API requests.",
+  "input_sha256": "503a947733cb239bf806bd785c4915bec46f2e0fa724978b1ae1769b6ce39bc7",
+  "source_sha256": {
+    "engine.py": "c996cf4d69bb784b7d658b36caeb6125f276fa242ba00c48456b75c7781ca9c6",
+    "research.py": "184125ed7e30ce003f54239c8e0a7a8a7e8eaf19c016b165b2ba3139ef732840",
+    "policy_eval.py": "e43e203ff649e8c23ca404780b8fd5ce01bf3d91f6741d857e6602c8af864175",
+    "server.py": "a69c0c4a3a17c79defcde16b20d5589ec39a377a77a37fd5d45ac829a62abc89"
+  },
+  "cases": 12,
+  "states_matched": 12,
+  "calculations_matched": 12,
+  "quotes_required": 21,
+  "quotes_missed": 0,
+  "findings": 32,
+  "exact": 32,
+  "rows": [
+    {
+      "id": "policy-review-01",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": "$180.00",
+      "minimum": "$180.00",
+      "missed": [],
+      "required": 2,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "policy-review-02",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 2,
+      "findings": 2
+    },
+    {
+      "id": "policy-review-03",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 1,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "policy-review-04",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 3,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "policy-review-05",
+      "expected": "conflict",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "policy-review-06",
+      "expected": "conflict",
+      "observed": "conflict",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 4,
+      "findings": 4
+    },
+    {
+      "id": "policy-review-07",
+      "expected": "insufficient",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 1,
+      "exact": 2,
+      "findings": 2
+    },
+    {
+      "id": "policy-review-08",
+      "expected": "insufficient",
+      "observed": "insufficient",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 0,
+      "exact": 0,
+      "findings": 0
+    },
+    {
+      "id": "policy-review-09",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 5,
+      "findings": 5
+    },
+    {
+      "id": "policy-review-10",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 2,
+      "findings": 2
+    },
+    {
+      "id": "policy-review-11",
+      "expected": "review_required",
+      "observed": "review_required",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 3,
+      "findings": 3
+    },
+    {
+      "id": "policy-review-12",
+      "expected": "evidence_found",
+      "observed": "evidence_found",
+      "expected_minimum": null,
+      "minimum": null,
+      "missed": [],
+      "required": 2,
+      "exact": 2,
+      "findings": 2
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+:root{--ink:#102e4d;--blue:#164fc6;--mint:#9bf2dc;--line:#cedbe5;--paper:#f0f6fa}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.5 "Avenir Next","Segoe UI",system-ui,sans-serif}
+header,main{width:min(1090px,92%);margin:auto}
+header,nav,header strong,.actions,.tabs,label,dl div,.legend{display:flex;align-items:center;gap:16px}
+header,label,dl div{justify-content:space-between}
+header{padding:20px 0;border-bottom:1px solid var(--line)}
+header strong{font-size:21px;letter-spacing:-1px;gap:8px}
+svg{width:30px;stroke:var(--blue);stroke-width:3;fill:none}
+a,button{font:inherit;color:var(--blue);font-weight:600;text-underline-offset:4px}
+nav a{text-decoration:none}
+a:hover{text-decoration:underline}
+.intro{margin:36px 0 26px}
+h1,h2,p{margin:0 0 12px}
+h1{font-size:clamp(34px,4.45vw,57px);letter-spacing:-.057em;line-height:1.07}
+h2{font-size:26px;line-height:1.16;letter-spacing:-.04em}
+.intro p{font-size:18px}
+.spread{display:grid;grid-template-columns:1fr 1fr;background:white;border-radius:22px;box-shadow:0 14px 38px #11365412}
+section{padding:clamp(22px,3vw,38px);min-width:0}
+.schedule{background:var(--ink);color:white;border-radius:20px;font-variant-numeric:tabular-nums}
+output,#difference{color:var(--mint);font-size:24px;font-weight:700}
+input{width:100%;accent-color:var(--mint);cursor:pointer;margin:14px 0 20px}
+#calendar{display:grid;grid-template-columns:repeat(12,1fr);gap:4px}
+#calendar span{border-radius:5px;text-align:center;font-size:14px;padding:13px 0;font-weight:600}
+#calendar .used,.legend span:first-child:before{background:var(--mint);color:var(--ink)}
+#calendar .due,.legend span+span:before{background:repeating-linear-gradient(135deg,#264968 0 5px,#335574 5px 7px)}
+.legend{margin-top:10px;font-size:14px}
+.legend span:before{content:"";display:inline-block;width:12px;height:12px;margin-right:6px;border-radius:2px}
+dl{margin:20px 0}
+dl div{border-top:1px solid #ffffff42;padding:10px 0}
+dd{margin:0;font-size:21px;font-weight:bold}
+small{display:block;color:#516881;overflow-wrap:anywhere}
+.schedule small{color:#bdd0e6}
+button,select{cursor:pointer;border:0;background:transparent;padding:9px 12px;border-radius:8px}
+button:hover,select{background:var(--paper)}
+button:disabled{opacity:.55;cursor:wait}
+.tabs{gap:0;margin:16px 0}
+button[aria-pressed=true]{background:#e4edff}
+.paper label,#trace label{font-size:14px;font-weight:600}
+textarea,blockquote{font:21px/1.35 Georgia,serif}
+textarea{display:block;width:100%;border:1px solid #9dafc1;resize:vertical;border-radius:8px;padding:10px 14px;color:var(--ink);margin:6px 0 12px}
+.actions{gap:4px;flex-wrap:wrap}
+#verify{background:var(--blue);color:white}
+#verify:hover{background:var(--ink)}
+#result{min-height:24px;color:#046149;font-weight:600;margin:12px 0}
+#result.bad{color:#ad3521}
+summary{cursor:pointer}
+details{margin-bottom:12px}
+blockquote{margin:12px 0}
+#trace{padding:44px 0}
+select{border:1px solid #9dafc1;background:white;font:inherit;color:inherit;margin:6px 0 0;max-width:100%}
+ol{display:grid;grid-template-columns:repeat(4,1fr);padding:0;list-style:none}
+li{border-left:3px solid var(--blue);padding:5px 16px;display:grid;gap:5px}
+footer{border-top:1px solid var(--line);padding:22px 0 42px}
+:focus-visible{outline:3px solid #cf7410;outline-offset:4px}
+@media(max-width:800px){.spread{grid-template-columns:1fr}ol{grid-template-columns:1fr 1fr;gap:18px}header,nav{gap:9px;font-size:14px}header strong{font-size:17px}.intro{margin:24px 0}#calendar{gap:2px}.paper button{padding:9px}#calendar span{font-size:12px}}
+@media(max-width:365px){header{flex-wrap:wrap}.actions{font-size:14px}ol{grid-template-columns:1fr}}
+video{display:block;width:100%;max-height:68vh;background:var(--ink);margin-bottom:18px;border-radius:12px}

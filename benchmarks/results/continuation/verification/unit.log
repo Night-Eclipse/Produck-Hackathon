@@ -1,0 +1,14 @@
+Wrote JSON report: /tmp/tmp73466jgo/results/report.json
+Wrote Markdown report: /tmp/tmp73466jgo/results/report.md
+[cases] 2 cases:
+  full_pages: recall=1.000, mrr=1.000, integrity=1.000, budget_ok=1.000, mean_chars=42.5
+  bm25_chunks: recall=1.000, mrr=1.000, integrity=1.000, budget_ok=1.000, mean_chars=42.5
+[holdout] 1 cases:
+  full_pages: recall=1.000, mrr=1.000, integrity=1.000, budget_ok=1.000, mean_chars=57.0
+  bm25_chunks: recall=1.000, mrr=1.000, integrity=1.000, budget_ok=1.000, mean_chars=57.0
+[negative_self_checks] 10/10 passed
+...........................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 203 tests in 19.992s
+
+OK

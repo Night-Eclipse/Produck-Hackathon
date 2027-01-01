@@ -1,0 +1,110 @@
+{
+  "format": "proofsearch-evidence-v1",
+  "mode": "fixture",
+  "status": "ok",
+  "records": [
+    {
+      "evidence": {
+        "id": "ev_6522cc73e392997de17a4d7d26b602ab",
+        "source_id": "src_84b9cd15a49749f1f92e66fc",
+        "url": "https://billing.acme.example/plans",
+        "title": "Acme plans and billing",
+        "provider": "fixture",
+        "retrieval_mode": "fixture",
+        "snapshot_digest": "e6bf8f3311faeca352afa3f92d59095d3154e04965a1b94691f1623538ba7a5d",
+        "normalization_version": "nfc-lines-v1",
+        "passage": "Acme Pro costs $15 monthly with a 12-month binding commitment. The advertised monthly price is billed each month.",
+        "start": 0,
+        "end": 113,
+        "offset_unit": "unicode_code_points",
+        "locator": "characters 0\u2013113",
+        "score": 15.579238,
+        "published_at": "2026-09-01T00:00:00Z",
+        "retrieved_at": "2026-12-31T00:00:00Z",
+        "access_status": "ok",
+        "freshness": "recent",
+        "untrusted": true,
+        "flags": [],
+        "truncated": false,
+        "integrity": "verified",
+        "quotation": "not_checked",
+        "support": "not_checked",
+        "role": "fixture",
+        "span_clipped": false,
+        "date_provenance": "synthetic",
+        "reason": "Lexical match with sentence context and source freshness"
+      },
+      "snapshot": "Acme Pro costs $15 monthly with a 12-month binding commitment. The advertised monthly price is billed each month."
+    },
+    {
+      "evidence": {
+        "id": "ev_89a1f34cc4bdb80add945806a6a53c05",
+        "source_id": "src_4a3d760d75ee1d619caf70e5",
+        "url": "https://terms.acme.example/pro",
+        "title": "Acme Pro service terms",
+        "provider": "fixture",
+        "retrieval_mode": "fixture",
+        "snapshot_digest": "b1a3e80ff814cd2cb89bff17c63e5e0f46088e628bb5aa50283930b5c4fead38",
+        "normalization_version": "nfc-lines-v1",
+        "passage": "The Acme Pro binding commitment applies to this plan. Early cancellation may require payment of the remaining commitment.",
+        "start": 0,
+        "end": 121,
+        "offset_unit": "unicode_code_points",
+        "locator": "characters 0\u2013121",
+        "score": 8.001384,
+        "published_at": "2026-09-01T00:00:00Z",
+        "retrieved_at": "2026-12-31T00:00:00Z",
+        "access_status": "ok",
+        "freshness": "recent",
+        "untrusted": true,
+        "flags": [],
+        "truncated": false,
+        "integrity": "verified",
+        "quotation": "not_checked",
+        "support": "not_checked",
+        "role": "fixture",
+        "span_clipped": false,
+        "date_provenance": "synthetic",
+        "reason": "Lexical match with sentence context and source freshness"
+      },
+      "snapshot": "The Acme Pro binding commitment applies to this plan. Early cancellation may require payment of the remaining commitment."
+    }
+  ],
+  "findings": [
+    {
+      "kind": "price",
+      "evidence_id": "ev_6522cc73e392997de17a4d7d26b602ab",
+      "quote": "Acme Pro costs $15 monthly with a 12-month binding commitment.",
+      "start": 0,
+      "end": 62
+    },
+    {
+      "kind": "commitment",
+      "evidence_id": "ev_6522cc73e392997de17a4d7d26b602ab",
+      "quote": "Acme Pro costs $15 monthly with a 12-month binding commitment.",
+      "start": 0,
+      "end": 62
+    },
+    {
+      "kind": "duration",
+      "evidence_id": "ev_6522cc73e392997de17a4d7d26b602ab",
+      "quote": "Acme Pro costs $15 monthly with a 12-month binding commitment.",
+      "start": 0,
+      "end": 62
+    },
+    {
+      "kind": "commitment",
+      "evidence_id": "ev_89a1f34cc4bdb80add945806a6a53c05",
+      "quote": "The Acme Pro binding commitment applies to this plan.",
+      "start": 0,
+      "end": 53
+    },
+    {
+      "kind": "condition",
+      "evidence_id": "ev_89a1f34cc4bdb80add945806a6a53c05",
+      "quote": "Early cancellation may require payment of the remaining commitment.",
+      "start": 54,
+      "end": 121
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "findings": 3,
+  "exact_findings": 3,
+  "issues": [
+    {
+      "label": "Monthly price",
+      "cited": false
+    },
+    {
+      "label": "Annual price",
+      "cited": false
+    },
+    {
+      "label": "Minimum term",
+      "cited": true
+    },
+    {
+      "label": "Cancellation",
+      "cited": true
+    },
+    {
+      "label": "Refund",
+      "cited": true
+    }
+  ],
+  "analysis_sha256": "6ffcd36f03de7761f2720f9ab02dd429a009f4a5b9bb1900114bc1c2918cdaf3",
+  "utc": "2027-01-01T10:11:31.484594+00:00",
+  "scope": "One public helpx.adobe.com billing query. Passage integrity only.",
+  "case": "adobe",
+  "passed": true,
+  "status": "ok",
+  "usage": {
+    "elapsed_ms": 9752,
+    "calls": 2,
+    "output_chars": 362,
+    "input_chars": 8527,
+    "cost_usd": null
+  },
+  "trace": [
+    {
+      "phase": "discover",
+      "provider": "tavily",
+      "status": "ok",
+      "elapsed_ms": 1440,
+      "route": "tavily:post:/search",
+      "detail": "Route ready."
+    },
+    {
+      "phase": "search",
+      "provider": "tavily",
+      "status": "ok",
+      "elapsed_ms": 2205,
+      "detail": "Bounded exact-host web search completed.",
+      "route": "tavily:post:/search"
+    },
+    {
+      "phase": "discover",
+      "provider": "firecrawl",
+      "status": "ok",
+      "elapsed_ms": 2239,
+      "route": "firecrawl:post:/scrape",
+      "detail": "Route ready."
+    },
+    {
+      "phase": "extract",
+      "provider": "firecrawl",
+      "status": "ok",
+      "elapsed_ms": 2752,
+      "detail": "Primary page extracted from the selected exact host.",
+      "route": "firecrawl:post:/scrape"
+    }
+  ],
+  "evidence": 2,
+  "verified": 2,
+  "review": "review_required",
+  "errors": [],
+  "adapter_sha256": "7711e631e60cbbadb05cd697de8bd04555861dff9adb69d5acab7f0ce89460da"
+}
